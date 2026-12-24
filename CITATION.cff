@@ -8,7 +8,15 @@ authors:
     affiliation: "Independent Researcher, Greenfield, Indiana, USA"
     orcid: "https://orcid.org/0009-0006-0733-6414"
 version: "1.0.0"
+doi: "10.5281/zenodo.25612649"
 date-released: "2026-12-24"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25612649"
+    description: "CERN Zenodo version v1.0.0 permanent archive DOI"
+  - type: doi
+    value: "10.5281/zenodo.25612648"
+    description: "CERN Zenodo concept DOI representing all versions"
 license:
   - MIT
   - CC-BY-4.0

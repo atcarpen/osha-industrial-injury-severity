@@ -1,11 +1,13 @@
 # Scale Divergence, Restricted-Duty Absorption, and Recordkeeping Artifacts in U.S. Industrial Workplace Injuries (OSHA ITA 2016–2025)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25612649.svg)](https://doi.org/10.5281/zenodo.25612649)
 [![License: MIT / CC-BY-4.0](https://img.shields.io/badge/License-MIT%20(code)%20%7C%20CC--BY--4.0%20(paper%20%26%20data)-0B3C5D.svg)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--0733--6414-A6CE39.svg)](https://orcid.org/0009-0006-0733-6414)
 [![Open-Science Linter](https://img.shields.io/badge/Open--Science%20Linter-5%2F5%20PASS-0F766E.svg)](scripts/lint_open_science_readiness.py)
 [![CARE Responsible AI](https://img.shields.io/badge/CARE%20%2B%20PNAS%20AI%20Audit-PASS%20(15%2F32%20Verified%2C%2017%20Quarantined)-6D28D9.svg)](CARE_Responsible_AI_Checklist.md)
 
 **Author:** Aaron Thomas Carpenter, MBA, PMP — Independent Researcher, Greenfield, Indiana, USA  
+**Permanent CERN Zenodo DOI (`v1.0.0`):** https://doi.org/10.5281/zenodo.25612649 *(All versions: https://doi.org/10.5281/zenodo.25612648)*  
 **ORCID:** https://orcid.org/0009-0006-0733-6414 · **OSF:** https://osf.io/skerx/  
 **Companion Open-Science Study #1 (*The Chuck Protocol*):** https://doi.org/10.5281/zenodo.25578259  
 **Manuscript:** [Markdown](manuscript/OSHA_ITA_Industrial_Injury_Severity.md) · [PDF](manuscript/OSHA_ITA_Industrial_Injury_Severity.pdf) · [DOCX](manuscript/OSHA_ITA_Industrial_Injury_Severity.docx)

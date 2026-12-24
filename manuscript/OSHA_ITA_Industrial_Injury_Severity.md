@@ -3,7 +3,7 @@
 **Author:** Aaron Thomas Carpenter, MBA, PMP — Independent Researcher, Greenfield, Indiana, USA  
 **ORCID:** https://orcid.org/0009-0006-0733-6414  
 **Date:** December 24, 2026  
-**Open Archive & Code Repository:** https://github.com/atcarpen/osha-industrial-injury-severity *(CERN Zenodo DOI auto-minting on Release `v1.0.0`)*  
+**Permanent Archive DOI (CERN Zenodo):** https://doi.org/10.5281/zenodo.25612649  
 **Open Repository (`MIT` Code / `CC-BY-4.0` Manuscript & Processed Data):** https://github.com/atcarpen/osha-industrial-injury-severity  
 **Open Science Framework Profile:** https://osf.io/skerx/  
 **Companion Open-Science Study #1 (*The Chuck Protocol*):** https://doi.org/10.5281/zenodo.25578259  
@@ -173,7 +173,7 @@ Zero quarantined claims were promoted into this manuscript; all **`31/31` (`100%
 
 **Responsible Use of Generative AI (PNAS & CARE Guidelines):** Google AI Co-Scientist Workbench (`Gemini 4 Neon`) and Google Antigravity were used on December 24, 2026 as human-directed research, stress-testing, and drafting support tools; no AI system meets authorship criteria or is listed as an author. All empirical computations (`2,273,973` Form 300A plant-years and `2,363,810` Form 300/301 cases) and 100% of figures were executed deterministically in local Python/DuckDB scripts over SHA-256-logged public OSHA archives (zero generative-AI-created or altered data images). Every AI-surfaced claim underwent two-stage primary-source verification (`workbench_exports/runs/RUN-20261224-01/audit_report.json`: `15/32` verified, `17` quarantined). The human author (Aaron Thomas Carpenter, MBA, PMP) independently verified and accepts full accountability for the entire study. The completed 8-principle CARE compliance report (`CARE_Responsible_AI_Checklist.md`; Knoechel et al., 2024, https://doi.org/10.31234/osf.io/g3m5f) is archived in the open repository.
 
-**Data & Code Availability:** All deterministic scripts (`scripts/01_fetch_and_clean_osha_ita.py`, `02_econometric_models.py`, `02b_verify_seed_citations_crossref.py`, `02c_audit_workbench_run01.py`, `02d_run01_reflection_stress_tests.py`, `03_generate_figures.py`, `04_build_verified_manuscript.py`, `lint_open_science_readiness.py`, `generate_care_checklist.py`), SHA-256 manifests, processed empirical CSV/JSON tables, 300-DPI figures, `31/31` live-verified BibTeX references (`manuscript/references_verified.bib`), pre-registration contract (`ADR-001`), and provenance audit logs are openly archived under dual `MIT` (code) / `CC-BY-4.0` (paper & processed data) licenses at https://github.com/atcarpen/osha-industrial-injury-severity.
+**Data & Code Availability:** All deterministic scripts (`scripts/01_fetch_and_clean_osha_ita.py`, `02_econometric_models.py`, `02b_verify_seed_citations_crossref.py`, `02c_audit_workbench_run01.py`, `02d_run01_reflection_stress_tests.py`, `03_generate_figures.py`, `04_build_verified_manuscript.py`, `lint_open_science_readiness.py`, `generate_care_checklist.py`), SHA-256 manifests, processed empirical CSV/JSON tables, 300-DPI figures, `31/31` live-verified BibTeX references (`manuscript/references_verified.bib`), pre-registration contract (`ADR-001`), and provenance audit logs are openly archived under dual `MIT` (code) / `CC-BY-4.0` (paper & processed data) licenses at https://github.com/atcarpen/osha-industrial-injury-severity and permanently archived via CERN Zenodo at https://doi.org/10.5281/zenodo.25612649.
 
 ---
 
