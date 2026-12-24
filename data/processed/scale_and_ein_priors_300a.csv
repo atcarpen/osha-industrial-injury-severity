@@ -1,0 +1,61 @@
+target_sector,emp_scale_band,ein_network_tier,n_plant_years,total_hours_worked,trir_hw,dart_hw,dafw_rate_hw,djtr_rate_hw,djtr_share_of_dart_pct,mean_djtr_days_per_case
+General Warehousing (NAICS 493110),1_20_to_99,1_Single_Plant,10123,935079449,3.573,2.615,1.317,1.298,49.64,41.03
+General Warehousing (NAICS 493110),1_20_to_99,2_Small_Multi_2_4,2560,217609880,3.738,2.858,1.469,1.39,48.62,39.8
+General Warehousing (NAICS 493110),1_20_to_99,3_Mid_Multi_5_19,4548,407022804,3.462,2.718,1.39,1.328,48.86,89.76
+General Warehousing (NAICS 493110),1_20_to_99,4_Large_Multi_20plus,10969,957542051,3.35,2.515,1.311,1.205,47.9,45.18
+General Warehousing (NAICS 493110),2_100_to_249,1_Single_Plant,3914,1181099409,3.822,2.923,1.449,1.475,50.44,41.54
+General Warehousing (NAICS 493110),2_100_to_249,2_Small_Multi_2_4,948,275690869,3.461,2.673,1.415,1.257,47.04,49.22
+General Warehousing (NAICS 493110),2_100_to_249,3_Mid_Multi_5_19,1684,489900645,3.735,3.004,1.542,1.462,48.65,131.41
+General Warehousing (NAICS 493110),2_100_to_249,4_Large_Multi_20plus,4037,1169934444,3.8,2.958,1.52,1.438,48.62,48.38
+General Warehousing (NAICS 493110),3_250_to_499,1_Single_Plant,1612,1048948924,4.409,3.476,1.751,1.725,49.63,43.91
+General Warehousing (NAICS 493110),3_250_to_499,2_Small_Multi_2_4,368,227860069,4.26,3.455,1.877,1.578,45.68,53.58
+General Warehousing (NAICS 493110),3_250_to_499,3_Mid_Multi_5_19,780,492615262,5.256,4.476,2.462,2.015,45.01,47.2
+General Warehousing (NAICS 493110),3_250_to_499,4_Large_Multi_20plus,2396,1427180447,5.107,4.222,2.039,2.183,51.71,50.01
+General Warehousing (NAICS 493110),4_500_to_999,1_Single_Plant,1136,1391149145,4.486,3.553,1.917,1.636,46.05,146.44
+General Warehousing (NAICS 493110),4_500_to_999,2_Small_Multi_2_4,155,186230029,4.428,3.597,1.84,1.757,48.85,49.46
+General Warehousing (NAICS 493110),4_500_to_999,3_Mid_Multi_5_19,366,435584315,4.735,3.985,2.442,1.543,38.72,47.26
+General Warehousing (NAICS 493110),4_500_to_999,4_Large_Multi_20plus,1500,1782035065,5.619,4.99,1.875,3.114,62.42,56.89
+General Warehousing (NAICS 493110),5_1000_plus,1_Single_Plant,503,1269251859,5.435,4.686,2.795,1.891,40.35,64.5
+General Warehousing (NAICS 493110),5_1000_plus,2_Small_Multi_2_4,51,106791669,4.04,3.468,2.217,1.251,36.07,59.69
+General Warehousing (NAICS 493110),5_1000_plus,3_Mid_Multi_5_19,94,201147454,4.025,3.394,1.884,1.509,44.48,55.83
+General Warehousing (NAICS 493110),5_1000_plus,4_Large_Multi_20plus,1576,5527991944,6.112,5.587,1.592,3.995,71.5,63.17
+Manufacturing (NAICS 31-33),1_20_to_99,1_Single_Plant,203266,19812538602,4.358,2.54,1.345,1.195,47.04,49.2
+Manufacturing (NAICS 31-33),1_20_to_99,2_Small_Multi_2_4,34360,3402257917,4.062,2.592,1.297,1.295,49.96,43.57
+Manufacturing (NAICS 31-33),1_20_to_99,3_Mid_Multi_5_19,27763,2767788061,3.216,2.142,1.038,1.104,51.56,46.68
+Manufacturing (NAICS 31-33),1_20_to_99,4_Large_Multi_20plus,18992,1884084729,2.944,2.006,0.98,1.026,51.15,46.29
+Manufacturing (NAICS 31-33),2_100_to_249,1_Single_Plant,81187,25306015221,3.781,2.377,1.088,1.289,54.23,53.7
+Manufacturing (NAICS 31-33),2_100_to_249,2_Small_Multi_2_4,17221,5411057559,3.483,2.295,1.069,1.226,53.4,45.52
+Manufacturing (NAICS 31-33),2_100_to_249,3_Mid_Multi_5_19,14257,4567565062,2.844,1.884,0.879,1.005,53.35,80.26
+Manufacturing (NAICS 31-33),2_100_to_249,4_Large_Multi_20plus,9099,2860200650,2.709,1.793,0.849,0.944,52.65,54.25
+Manufacturing (NAICS 31-33),3_250_to_499,1_Single_Plant,29874,20744517819,3.054,1.985,0.848,1.137,57.26,52.53
+Manufacturing (NAICS 31-33),3_250_to_499,2_Small_Multi_2_4,7065,4763595672,2.872,1.951,0.891,1.061,54.35,49.75
+Manufacturing (NAICS 31-33),3_250_to_499,3_Mid_Multi_5_19,6016,4197306386,2.349,1.569,0.755,0.814,51.86,58.42
+Manufacturing (NAICS 31-33),3_250_to_499,4_Large_Multi_20plus,3521,2500882494,2.436,1.705,0.738,0.967,56.71,54.31
+Manufacturing (NAICS 31-33),4_500_to_999,1_Single_Plant,11694,15936267736,2.499,1.641,0.68,0.961,58.55,65.31
+Manufacturing (NAICS 31-33),4_500_to_999,2_Small_Multi_2_4,2815,3737730225,2.342,1.616,0.795,0.821,50.83,55.05
+Manufacturing (NAICS 31-33),4_500_to_999,3_Mid_Multi_5_19,2823,3817059651,2.039,1.401,0.717,0.684,48.79,59.62
+Manufacturing (NAICS 31-33),4_500_to_999,4_Large_Multi_20plus,1915,2593645082,2.72,1.979,0.944,1.035,52.28,58.54
+Manufacturing (NAICS 31-33),5_1000_plus,1_Single_Plant,4926,22205961231,2.506,1.657,0.71,0.947,57.15,56.26
+Manufacturing (NAICS 31-33),5_1000_plus,2_Small_Multi_2_4,1076,4361791827,2.076,1.374,0.573,0.8,58.26,56.4
+Manufacturing (NAICS 31-33),5_1000_plus,3_Mid_Multi_5_19,1568,6401933400,1.84,1.171,0.597,0.575,49.06,71.6
+Manufacturing (NAICS 31-33),5_1000_plus,4_Large_Multi_20plus,1660,9847708148,2.617,1.902,0.947,0.955,50.22,52.67
+Specialty Trade Contractors (NAICS 238),1_20_to_99,1_Single_Plant,89843,7885034043,3.89,2.376,1.427,0.949,39.95,55.97
+Specialty Trade Contractors (NAICS 238),1_20_to_99,2_Small_Multi_2_4,6116,537698041,3.712,2.452,1.271,1.182,48.19,44.18
+Specialty Trade Contractors (NAICS 238),1_20_to_99,3_Mid_Multi_5_19,7292,639700878,2.521,1.761,0.841,0.92,52.23,102.23
+Specialty Trade Contractors (NAICS 238),1_20_to_99,4_Large_Multi_20plus,8446,805003511,1.885,1.356,0.63,0.725,53.52,58.0
+Specialty Trade Contractors (NAICS 238),2_100_to_249,1_Single_Plant,20563,6011534204,3.174,1.996,1.025,0.97,48.62,58.0
+Specialty Trade Contractors (NAICS 238),2_100_to_249,2_Small_Multi_2_4,1557,461005475,3.081,2.04,0.985,1.055,51.71,44.17
+Specialty Trade Contractors (NAICS 238),2_100_to_249,3_Mid_Multi_5_19,1489,443418688,1.904,1.278,0.561,0.717,56.1,55.3
+Specialty Trade Contractors (NAICS 238),2_100_to_249,4_Large_Multi_20plus,1964,564965998,1.278,0.918,0.393,0.525,57.23,57.65
+Specialty Trade Contractors (NAICS 238),3_250_to_499,1_Single_Plant,5104,3388074100,2.35,1.486,0.68,0.806,54.24,43.21
+Specialty Trade Contractors (NAICS 238),3_250_to_499,2_Small_Multi_2_4,362,243164609,2.504,1.559,0.658,0.901,57.78,44.84
+Specialty Trade Contractors (NAICS 238),3_250_to_499,3_Mid_Multi_5_19,411,284055397,1.573,1.04,0.467,0.573,55.11,52.36
+Specialty Trade Contractors (NAICS 238),3_250_to_499,4_Large_Multi_20plus,318,211428415,0.889,0.608,0.236,0.373,61.28,52.09
+Specialty Trade Contractors (NAICS 238),4_500_to_999,1_Single_Plant,1655,2224102354,1.874,1.189,0.484,0.705,59.31,45.73
+Specialty Trade Contractors (NAICS 238),4_500_to_999,2_Small_Multi_2_4,147,201541726,1.211,0.702,0.246,0.455,64.92,53.02
+Specialty Trade Contractors (NAICS 238),4_500_to_999,3_Mid_Multi_5_19,126,175845564,1.384,0.945,0.381,0.564,59.69,44.68
+Specialty Trade Contractors (NAICS 238),4_500_to_999,4_Large_Multi_20plus,84,110624128,0.485,0.246,0.116,0.13,52.94,64.79
+Specialty Trade Contractors (NAICS 238),5_1000_plus,1_Single_Plant,698,2665540821,1.254,0.742,0.293,0.45,60.56,52.89
+Specialty Trade Contractors (NAICS 238),5_1000_plus,2_Small_Multi_2_4,41,170188888,1.004,0.543,0.212,0.331,61.04,56.21
+Specialty Trade Contractors (NAICS 238),5_1000_plus,3_Mid_Multi_5_19,68,245340360,0.953,0.481,0.184,0.297,61.69,67.3
+Specialty Trade Contractors (NAICS 238),5_1000_plus,4_Large_Multi_20plus,72,245053649,0.464,0.31,0.147,0.163,52.63,56.94

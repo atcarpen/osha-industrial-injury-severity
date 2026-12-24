@@ -1,0 +1,210 @@
+{
+  "generated_at_utc": "2026-12-24T06:26:16.321049+00:00",
+  "source_hub_url": "https://www.osha.gov/itadata",
+  "schema_audit": {
+    "summary_300a": {
+      "2025": {
+        "raw_column_count": 32,
+        "loaded_rows": 400288,
+        "has_naics_year_native": true,
+        "used_date_submitted_alias": true
+      },
+      "2024": {
+        "raw_column_count": 32,
+        "loaded_rows": 398620,
+        "has_naics_year_native": true,
+        "used_date_submitted_alias": false
+      },
+      "2023": {
+        "raw_column_count": 32,
+        "loaded_rows": 394234,
+        "has_naics_year_native": true,
+        "used_date_submitted_alias": false
+      },
+      "2022": {
+        "raw_column_count": 31,
+        "loaded_rows": 346799,
+        "has_naics_year_native": false,
+        "used_date_submitted_alias": false
+      },
+      "2021": {
+        "raw_column_count": 31,
+        "loaded_rows": 317978,
+        "has_naics_year_native": false,
+        "used_date_submitted_alias": false
+      },
+      "2020": {
+        "raw_column_count": 31,
+        "loaded_rows": 293391,
+        "has_naics_year_native": false,
+        "used_date_submitted_alias": false
+      },
+      "2019": {
+        "raw_column_count": 31,
+        "loaded_rows": 290475,
+        "has_naics_year_native": false,
+        "used_date_submitted_alias": false
+      },
+      "2018": {
+        "raw_column_count": 31,
+        "loaded_rows": 289534,
+        "has_naics_year_native": false,
+        "used_date_submitted_alias": false
+      },
+      "2017": {
+        "raw_column_count": 31,
+        "loaded_rows": 259758,
+        "has_naics_year_native": false,
+        "used_date_submitted_alias": false
+      },
+      "2016": {
+        "raw_column_count": 31,
+        "loaded_rows": 214978,
+        "has_naics_year_native": false,
+        "used_date_submitted_alias": false
+      }
+    },
+    "case_detail": {
+      "2025": {
+        "raw_column_count": 39,
+        "loaded_rows": 784227,
+        "has_oiics_pred": false,
+        "has_unexpected_naics_soc_combo": true,
+        "has_soc_reviewed": false,
+        "used_year_filing_for_alias": false
+      },
+      "2024": {
+        "raw_column_count": 49,
+        "loaded_rows": 688649,
+        "has_oiics_pred": true,
+        "has_unexpected_naics_soc_combo": false,
+        "has_soc_reviewed": true,
+        "used_year_filing_for_alias": false
+      },
+      "2023": {
+        "raw_column_count": 49,
+        "loaded_rows": 890934,
+        "has_oiics_pred": true,
+        "has_unexpected_naics_soc_combo": false,
+        "has_soc_reviewed": true,
+        "used_year_filing_for_alias": true
+      }
+    }
+  },
+  "hnc_verification_gates": {
+    "null_estab_type_years": [],
+    "hnc05_min_hpw": 200.0,
+    "hnc05_max_hpw": 4500.0,
+    "hnc08_unrecoded_9999_count": 0,
+    "hnc01_zero_injury_100plus_preserved": 37060,
+    "hnc02_hours_match_exact": true,
+    "hnc07_redacted_columns_found": 0
+  },
+  "form_300a_clean_totals": {
+    "clean_plant_years_2016_2025": 2273973,
+    "clean_plant_years_2023_2025": 814442,
+    "unique_composite_facilities_hnc03": 996050,
+    "exact_2000h_rows": 23033,
+    "exact_2000h_pct": 1.01,
+    "sensitivity_500h_rows": 2223367,
+    "federal_osha_state_rows": 1338971,
+    "federal_osha_state_pct": 58.88,
+    "n_mfg_31_33": 481098,
+    "n_wh_493": 58862,
+    "n_wh_493110": 49320,
+    "n_trades_238": 146356
+  },
+  "case_detail_clean_totals_2023_2025": {
+    "clean_cases_2023_2025": 2363810,
+    "cases_with_oiics_pred_2023_2024": 1579583,
+    "soc_9999_cases": 344451,
+    "soc_9999_pct": 14.57,
+    "high_conf_soc_cases": 1615694,
+    "high_conf_soc_pct": 68.35,
+    "time_known_cases": 2107647,
+    "valid_elapsed_shift_cases": 1860402,
+    "valid_elapsed_shift_pct_of_time_known": 88.27,
+    "dafw_180d_cap_cases": 42984,
+    "djtr_180d_cap_cases": 30194
+  },
+  "left_join_100plus_hnc01_summary_2023_2025": {
+    "total_100plus_300a_plant_years": 305390,
+    "zero_injury_100plus_plants_preserved": 37060,
+    "zero_injury_100plus_pct": 12.14,
+    "matched_case_detail_plants": 152238,
+    "total_linked_case_rows": 2020681
+  },
+  "sector_pooled_rates_2023_2025": [
+    {
+      "sector": "General Warehousing (NAICS 493110)",
+      "n_plant_years": 19467,
+      "trir_hw": 4.549,
+      "dart_hw": 3.961,
+      "dafw_hw": 1.381,
+      "djtr_hw": 2.58,
+      "djtr_share_of_dart_pct": 65.13
+    },
+    {
+      "sector": "Manufacturing (NAICS 31-33)",
+      "n_plant_years": 165151,
+      "trir_hw": 2.713,
+      "dart_hw": 1.769,
+      "dafw_hw": 0.821,
+      "djtr_hw": 0.948,
+      "djtr_share_of_dart_pct": 53.59
+    },
+    {
+      "sector": "Other Private Sectors",
+      "n_plant_years": 570966,
+      "trir_hw": 3.58,
+      "dart_hw": 2.24,
+      "dafw_hw": 1.275,
+      "djtr_hw": 0.965,
+      "djtr_share_of_dart_pct": 43.08
+    },
+    {
+      "sector": "Specialty Trade Contractors (NAICS 238)",
+      "n_plant_years": 55348,
+      "trir_hw": 2.376,
+      "dart_hw": 1.502,
+      "dafw_hw": 0.792,
+      "djtr_hw": 0.71,
+      "djtr_share_of_dart_pct": 47.24
+    },
+    {
+      "sector": "Warehousing & Storage (NAICS 493)",
+      "n_plant_years": 22977,
+      "trir_hw": 4.456,
+      "dart_hw": 3.874,
+      "dafw_hw": 1.382,
+      "djtr_hw": 2.492,
+      "djtr_share_of_dart_pct": 64.32
+    }
+  ],
+  "exported_csv_row_counts": {
+    "hnc_cleaning_audit_waterfall.csv": 11,
+    "oiics_classification_crosswalk.csv": 94,
+    "sector_year_empirical_priors_300a.csv": 50,
+    "overtime_band_priors_300a.csv": 21,
+    "scale_and_ein_priors_300a.csv": 60,
+    "case_detail_join_and_mechanism_priors_2023_2025.csv": 12,
+    "naics238_pyramid_truncation_priors.csv": 8
+  },
+  "clean_parquet_snapshots": {
+    "summary_300a_clean": {
+      "relpath": "data/raw/parquet/summary_300a_clean.parquet",
+      "rows": 2273973,
+      "size_mb": 247.27
+    },
+    "case_detail_clean": {
+      "relpath": "data/raw/parquet/case_detail_clean.parquet",
+      "rows": 2363810,
+      "size_mb": 55.58
+    },
+    "estab_300a_case_left_joined_2023_2025": {
+      "relpath": "data/raw/parquet/estab_300a_case_left_joined_2023_2025.parquet",
+      "rows": 305390,
+      "size_mb": 33.99
+    }
+  }
+}

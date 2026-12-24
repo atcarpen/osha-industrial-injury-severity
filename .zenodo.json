@@ -1,0 +1,44 @@
+{
+  "title": "Scale Divergence, Restricted-Duty Absorption, and Recordkeeping Artifacts in U.S. Industrial Workplace Injuries: Count-Offset Econometric Evidence from 2.27 Million Public OSHA ITA Filings (2016–2025)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-24",
+  "description": "<p><strong>Background:</strong> Public U.S. Occupational Safety and Health Administration (OSHA) Injury Tracking Application (ITA) disclosures now span ten Form 300A establishment summary waves (2016–2025) and three Form 300/301 incident-level Case Detail waves (2023–2025), yet naive analyses routinely fail from shared-variable ratio bias, zero-injury truncation, and an undocumented CY 2023–2024 OIICS taxonomy flip.</p><p><strong>Methods:</strong> We scraped and SHA-256-hashed all 17 live public OSHA ITA assets (3,206,055 Form 300A filings cleaned to 2,273,973 private-sector establishment-years across 996,050 composite facilities; 2,363,810 Form 300/301 cases), enforcing eight pre-registered Hard Negative Constraints (<code>HNC-01</code>–<code>HNC-08</code>) and a year-aware OIICS v2.01 (2023) to v3.03 (2024) crosswalk correcting the <code>Nature 12</code> code flip (299,613 MSD cases in 2023 vs. 26,441 acute wounds in 2024). Across Manufacturing (<code>NAICS 31–33</code>), General Warehousing &amp; Fulfillment (<code>NAICS 493110</code>), and Specialty Trade Contractors (<code>NAICS 238</code>), we estimated five pre-registered hypotheses (<code>H1</code>–<code>H5</code>) plus three Reflection stress tests (<code>S1</code>–<code>S3</code>) using machine-precision-verified sparse Negative Binomial (NB2), Quasi-Poisson, Fractional Logit, and Conditional Establishment-by-Year Fixed-Effects Poisson models (<code>OFFSET(LN(total_hours_worked))</code>) with two-way corporate <code>ein</code> and <code>state &times; NAICS4</code> clustered SEs and Benjamini–Hochberg FDR correction.</p><p><strong>Key Findings:</strong> (1) <em>Mega-Fulfillment Scale Divergence (H3 &amp; S1):</em> In <code>NAICS 493110</code>, headcount strongly drove Overexertion/Repetitive rates (<code>IRR = 1.230</code>, <code>p = 0.0020</code>; divergence vs. Manufacturing <code>IRR = 1.482</code>, <code>p = 6.85e-9</code>; <code>4.19&times;</code> surge to <code>3.668/200k hrs</code> and <code>78.74%</code> restricted-duty <code>DJTR/DART</code> routing at <code>1,000+</code>-worker hubs), while Acute Contact remained flat (<code>IRR = 0.955</code>). Excluding the Top-1 and Top-3 corporate parent <code>ein</code>s strengthened divergence to <code>IRR = 1.555</code> and <code>1.692</code> (<code>p = 1.75e-17</code>). (2) <em>Multi-Plant Restricted-Duty Duration (H1 &amp; S3):</em> Corporate parent network size did not alter MSD <code>DJTR</code> share after controlling for facility size and <code>ein</code> clustering (<code>OR = 1.010</code>), but lengthened uncensored (&lt;180-day) MSD <code>DJTR</code> duration (<code>n = 41,065</code>, <code>IRR = 1.024</code>, <code>p = 0.0056</code>) with zero 180-day cap distortion (<code>OR = 0.989</code>). (3) <em>Overtime Curvature &amp; Thermal Synergy (H2, S2 &amp; H5):</em> Convex incidence curvature above 2,250 hrs/yr held across all three sectors in contemporaneous and lagged <code>H(t-1)/E(t-1)</code> splines (<code>p &lt;= 0.0094</code>), while within-plant-year afternoon risk rose <code>+7.6%–8.4%</code> during July–August high-overtime periods (<code>n = 311,088</code> plant-months); shift-tail &ge;8.5h severe probability was null (<code>OR = 0.969</code>). (4) <em>Specialty-Trade Pyramid Truncation Falsified (H4):</em> Unadjusted <code>+33.6%</code> <code>DAFW</code> days in zero-Column-J <code>NAICS 238</code> shops reversed to <code>IRR = 0.836</code> (<code>p = 1.42e-14</code>) after headcount and lagged <code>DART_t</code> controls (Simpson's Paradox).</p><p><strong>Open Science &amp; Responsible AI Governance:</strong> Exempt public federal regulatory data (45 CFR 46.104(d)(4)); zero raw tax identifiers or PII disclosed. Includes full deterministic Python/DuckDB pipeline, 31/31 live HTTP-200 verified references, two-stage AI provenance audit (<code>15/32</code> verified, <code>17/32</code> quarantined), 5/5 Open-Science Readiness Linter pass, and 8-principle CARE + PNAS Responsible AI report.</p>",
+  "creators": [
+    {
+      "name": "Carpenter, Aaron Thomas",
+      "affiliation": "Independent Researcher, Greenfield, Indiana, USA",
+      "orcid": "0009-0006-0733-6414"
+    }
+  ],
+  "keywords": [
+    "OSHA Injury Tracking Application",
+    "workplace injury severity",
+    "fulfillment warehousing NAICS 493110",
+    "manufacturing NAICS 31-33",
+    "specialty trade contractors NAICS 238",
+    "restricted duty DJTR",
+    "count-offset econometrics",
+    "OIICS taxonomy",
+    "occupational safety and health",
+    "open science",
+    "CARE responsible AI"
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "version": "v1.0.0",
+  "notes": "Ethics: Secondary analysis of publicly available, de-identified U.S. federal OSHA regulatory records (29 CFR 1904.41), exempt under 45 CFR 46.104(d)(4). Dual license: MIT (code under scripts/) and CC-BY-4.0 (manuscript, figures, processed data). Responsible AI: Completed 8-principle CARE + PNAS compliance report (CARE_Responsible_AI_Checklist.md) and two-stage provenance audit (workbench_exports/runs/RUN-20261224-01/audit_report.json) archived in repository.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/atcarpen/osha-industrial-injury-severity",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25578259",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

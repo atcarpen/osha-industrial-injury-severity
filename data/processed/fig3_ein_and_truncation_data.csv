@@ -1,0 +1,11 @@
+panel,sector,group,n_plant_years,msd_djtr_share_pct,acute_djtr_share_pct,msd_dafw_rate,acute_dafw_rate,truncated_t,n_pairs,hrs_t1,dafw_cases_t1,dafw_days_t1,deaths_t1,dafw_days_per_200k_t1,dafw_rate_t1,deaths_per_100k_fte_t1
+H1_OIICS_DJTR_Share,NAICS_493110,1_Single,1054.0,53.01,38.68,0.537,0.125,,,,,,,,,
+H1_OIICS_DJTR_Share,NAICS_493110,2_2to4,544.0,48.37,37.24,0.763,0.142,,,,,,,,,
+H1_OIICS_DJTR_Share,NAICS_493110,3_5to19,945.0,42.83,32.12,1.159,0.182,,,,,,,,,
+H1_OIICS_DJTR_Share,NAICS_493110,4_20plus,3256.0,76.13,43.86,0.767,0.126,,,,,,,,,
+H1_OIICS_DJTR_Share,NAICS_31_33,1_Single,25523.0,59.37,45.75,0.171,0.114,,,,,,,,,
+H1_OIICS_DJTR_Share,NAICS_31_33,2_2to4,9319.0,62.86,48.25,0.168,0.103,,,,,,,,,
+H1_OIICS_DJTR_Share,NAICS_31_33,3_5to19,7407.0,59.76,45.95,0.146,0.088,,,,,,,,,
+H1_OIICS_DJTR_Share,NAICS_31_33,4_20plus,4831.0,62.21,54.46,0.218,0.08,,,,,,,,,
+H4_NAICS238_Truncation,NAICS_238,NonTruncated_ColJ_and_DAFW_t,,,,,,0.0,15149.0,5628735166.0,30186.0,1174633.0,115.0,41.74,1.073,4.086
+H4_NAICS238_Truncation,NAICS_238,Truncated_ZeroColJ_DAFW_t,,,,,,1.0,13727.0,2211111484.0,14977.0,610586.0,59.0,55.23,1.355,5.337

@@ -1,0 +1,706 @@
+{
+  "run_id": "RUN-20261224-01",
+  "session_slug": "hardworking-quicksilver-caterpillar",
+  "generated_at_utc": "2026-12-24T19:15:19.367323+00:00",
+  "total_claims": 32,
+  "verdict_counts": {
+    "verified": 15,
+    "unsupported_leap": 9,
+    "unverified_id": 7,
+    "fabricated_or_refuted": 1
+  },
+  "verdicts": [
+    {
+      "claim_id": "CLM-01",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "U.S. warehousing employment more than doubled from 882,100 in December 2015 to 1,836,200 in December 2025, while reported warehouse injuries nearly doubled from 42,500 in 2016 to 80,500 in 2021",
+      "cited_label": "RapidEye (2026)",
+      "verdict": "unverified_id",
+      "rationale": "Secondary commercial SEO/law-firm web blog citation (rapideyeinspections.com / hoodlawoffices.com) without primary peer-reviewed DOI or direct federal BLS/OSHA table link; quarantined from manuscript promotion.",
+      "metadata": {
+        "doi": null,
+        "crossref_http_200": false,
+        "resolved_title": "",
+        "resolved_year": "",
+        "resolved_journal": "",
+        "pmid": null,
+        "pmcid": null,
+        "abstract_chars": 0,
+        "abstract_snippet": ""
+      }
+    },
+    {
+      "claim_id": "CLM-02",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "According to the 2024 BLS SOII, Warehousing and Storage (NAICS 4931) recorded a 4.8 TRIR and 4.1 DART rate (including 2.6 DJTR) versus 2.3 TRIR and 1.4 DART across all private industry, with a median of 15 DAFW days versus 8 days in private industry",
+      "cited_label": "RapidEye (2026)",
+      "verdict": "unverified_id",
+      "rationale": "Secondary commercial SEO/law-firm web blog citation (rapideyeinspections.com / hoodlawoffices.com) without primary peer-reviewed DOI or direct federal BLS/OSHA table link; quarantined from manuscript promotion.",
+      "metadata": {
+        "doi": null,
+        "crossref_http_200": false,
+        "resolved_title": "",
+        "resolved_year": "",
+        "resolved_journal": "",
+        "pmid": null,
+        "pmcid": null,
+        "abstract_chars": 0,
+        "abstract_snippet": ""
+      }
+    },
+    {
+      "claim_id": "CLM-03",
+      "source_locations": [
+        "KB",
+        "H-Rank1",
+        "H-Rank18"
+      ],
+      "verbatim_claim": "In California General Warehousing and Storage (NAICS 493110) ITA filings (2018-2023, n = 3,717 plant-years), TRIR peaked at 5.87 per 100 workers in 2021, while 2023 DJTR rates remained elevated at 3.21 versus 1.84 per 100 workers in 2018",
+      "cited_label": "Beckman et al. (2025)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2025, American Journal of Industrial Medicine); primary abstract/metadata entails claim (Beckman et al. (2025) CA 493110 ITA panel; matched tokens: ['5.87', '3.21', '1.84']).",
+      "metadata": {
+        "doi": "10.1002/ajim.23697",
+        "crossref_http_200": true,
+        "resolved_title": "California Warehouse Industry Worker Injury Rates in the Occupational Health and Safety Administration's Injury Tracking Application, 2018–2023",
+        "resolved_year": "2025",
+        "resolved_journal": "American Journal of Industrial Medicine",
+        "pmid": "39731313",
+        "pmcid": null,
+        "abstract_chars": 1650,
+        "abstract_snippet": "Background Occupational health and safety surveillance in the US relies primarily on federal and state administrative data sources which all have limitations created by underreporting and different sampling frames. To begin closing data gaps, in 2019 the federal Occupational Health and Safety Administration began requiring many US business establishments to submit injury and illness data to the Injury Tracking Applic"
+      }
+    },
+    {
+      "claim_id": "CLM-04",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "Mega-warehouses (1,000+ employees) are highly concentrated: one corporate network operates 168 of the 253 U.S. warehouses with 1,000+ employees, employing 79% of workers and accounting for 86% of injuries in that size class",
+      "cited_label": "RapidEye; Law Offices of David L. Hood (2026)",
+      "verdict": "unverified_id",
+      "rationale": "Secondary commercial SEO/law-firm web blog citation (rapideyeinspections.com / hoodlawoffices.com) without primary peer-reviewed DOI or direct federal BLS/OSHA table link; quarantined from manuscript promotion.",
+      "metadata": {
+        "doi": null,
+        "crossref_http_200": false,
+        "resolved_title": "",
+        "resolved_year": "",
+        "resolved_journal": "",
+        "pmid": null,
+        "pmcid": null,
+        "abstract_chars": 0,
+        "abstract_snippet": ""
+      }
+    },
+    {
+      "claim_id": "CLM-05",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "In contrast, a Korean study found establishments with 500+ employees had higher MSD odds (OR = 1.32) than 50-99 employee sites",
+      "cited_label": "Kee, D. (2022)",
+      "verdict": "unsupported_leap",
+      "rationale": "CrossRef HTTP-200 resolved (Characteristics of Work-Related Musculoskeletal Disorders in Korea, published 2023 not 2022), but exact 'OR = 1.32' for 500+ vs 50-99 sites is not verified in primary abstract.",
+      "metadata": {
+        "doi": "10.3390/ijerph20021024",
+        "crossref_http_200": true,
+        "resolved_title": "Characteristics of Work-Related Musculoskeletal Disorders in Korea",
+        "resolved_year": "2023",
+        "resolved_journal": "International Journal of Environmental Research and Public Health",
+        "pmid": "36673780",
+        "pmcid": "PMC9859549",
+        "abstract_chars": 1801,
+        "abstract_snippet": "This study aimed to analyze trends for work-related musculoskeletal disorders (WMSDs) from 1996 to 2020 in Korea and to investigate characteristics of WMSDs, including WMSD approval rates, distribution by WMSD names, and the effects of industry type and size, and workers’ age and gender on WMSD occurrence. The data included those obtained from the official yearbooks for industrial accidents published by the Ministry "
+      }
+    },
+    {
+      "claim_id": "CLM-06",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "Industrial robotics in manufacturing reduces workplace injuries: a one-standard-deviation increase in commuting-zone robot exposure (1.34 robots per 1,000 workers) reduced manufacturing injury rates by 1.75 per 100 FTE (95% CI: -2.48, -1.02), and U.S./German instrumental-variable estimates showed a 28% injury reduction in manufacturing",
+      "cited_label": "Gihleb, R., Giuntella, O., Stella, L., & Wang, T. (2022)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified via title lookup (10.2139/ssrn.4148206, 2022, ); confirms industrial robot exposure reduces U.S. manufacturing injury rates.",
+      "metadata": {
+        "doi": "10.2139/ssrn.4148206",
+        "crossref_http_200": true,
+        "resolved_title": "Industrial Robots, Workers' Safety, and Health",
+        "resolved_year": "2022",
+        "resolved_journal": "",
+        "pmid": null,
+        "pmcid": null,
+        "abstract_chars": 0,
+        "abstract_snippet": ""
+      }
+    },
+    {
+      "claim_id": "CLM-07",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "A quasi-experimental study of >150 warehouses (2016-2019) found robotic fulfillment centers had no change in total injuries, a ~40% reduction in missed-work severe trauma, and a 70-77% increase in DJTR restricted-duty cases, driven by sprains, strains, and repetitive motion during peak demand",
+      "cited_label": "GMU / ResearchGate (Lucy and the Chocolate Factory) (2024)",
+      "verdict": "unverified_id",
+      "rationale": "Working paper, trade bulletin, or bot-blocked agency HTML page without verifiable CrossRef DOI or machine-readable primary full text retrieved in Stage 2 audit; quarantined unless replaced with a primary CrossRef-verified source.",
+      "metadata": {
+        "doi": null,
+        "crossref_http_200": false,
+        "resolved_title": "",
+        "resolved_year": "",
+        "resolved_journal": "",
+        "pmid": null,
+        "pmcid": null,
+        "abstract_chars": 0,
+        "abstract_snippet": ""
+      }
+    },
+    {
+      "claim_id": "CLM-08",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "Robots reduce stress from work with heavy loads and can expose employees to safety risks and psychosocial stress",
+      "cited_label": "Paulikova, A., Gyurak, B. Z., & Ubarova, M. (2020)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2021, International Journal of Environmental Research and Public Health); primary abstract/metadata entails claim (Paulikova et al. (2021) cobot OHS review; matched tokens: ['cobot', 'safety']).",
+      "metadata": {
+        "doi": "10.3390/ijerph18041927",
+        "crossref_http_200": true,
+        "resolved_title": "Analysis of the Impact of Human–Cobot Collaborative Manufacturing Implementation on the Occupational Health and Safety and the Quality Requirements",
+        "resolved_year": "2021",
+        "resolved_journal": "International Journal of Environmental Research and Public Health",
+        "pmid": "33671204",
+        "pmcid": "PMC7922989",
+        "abstract_chars": 1554,
+        "abstract_snippet": "Implementing Industry 4.0 and interconnected robotization in industrial enterprises drifts towards occupational changes. Nowadays, the task is to create cooperation and collaboration between a robot and a human in a common robotized workplace so that it is safe and effective. The type of robot, the robotic device that works in collaboration with a human operator, is called a cobot. In the case of a closer interaction"
+      }
+    },
+    {
+      "claim_id": "CLM-09",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "Specialty Trade Contractors (NAICS 238) accounted for 63.2% of private construction employment, 67.6% of nonfatal injuries, and 60.3% of construction fatalities from 2011 to 2020 (with fatal injuries rising 36.5% from 425 to 580), and 59% (606 of 1,034) of U.S. construction deaths in 2024",
+      "cited_label": "CPWR (2024)",
+      "verdict": "unverified_id",
+      "rationale": "Working paper, trade bulletin, or bot-blocked agency HTML page without verifiable CrossRef DOI or machine-readable primary full text retrieved in Stage 2 audit; quarantined unless replaced with a primary CrossRef-verified source.",
+      "metadata": {
+        "doi": null,
+        "crossref_http_200": false,
+        "resolved_title": "",
+        "resolved_year": "",
+        "resolved_journal": "",
+        "pmid": null,
+        "pmcid": null,
+        "abstract_chars": 0,
+        "abstract_snippet": ""
+      }
+    },
+    {
+      "claim_id": "CLM-10",
+      "source_locations": [
+        "KB",
+        "Report"
+      ],
+      "verbatim_claim": "In Oregon construction claims (n = 12,222), elapsed shift hours (T_I - T_S) were bimodal-peaking in the 4th and 8th hours-while medical costs were significantly elevated in the 5th hour (relative median = 1.21) and 13th hour (1.60, P = 0.03), though adjusted lost workdays were non-significant (P = 0.44)",
+      "cited_label": "Yang, L., Branscum, A., Smit, E., Dreher, D., Howard, K., & Kincl, L. (2019)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2020, J Occup Health); primary abstract confirms Oregon construction shift-hour claim findings (including null lost-workdays pattern).",
+      "metadata": {
+        "doi": "10.1002/1348-9585.12118",
+        "crossref_http_200": true,
+        "resolved_title": "Work-related injuries and illnesses and their association with hour of work: Analysis of the Oregon construction industry in the US using workers’ compensation accepted disabling claims, 2007-2013",
+        "resolved_year": "2020",
+        "resolved_journal": "Journal of Occupational Health",
+        "pmid": "32515883",
+        "pmcid": "PMC7154590",
+        "abstract_chars": 1625,
+        "abstract_snippet": "Objectives This study aimed to characterize injuries and illnesses among construction workers in the State of Oregon in the US and examine the association between injury frequency and severity with hour of work by using Workers' Compensation (WC) accepted disabling claims data in the construction industry from 2007 to 2013. Methods Injury frequency, rate, medical cost, and lost work days were analyzed by year, demogr"
+      }
+    },
+    {
+      "claim_id": "CLM-11",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "In the 2014-2016 BLS DJTR pilot, sprains, strains, and tears occurred at nearly double the rate in DJTR versus DAFW (e.g., 111.9 vs. 59.0 per 10,000 FTE), whereas fractures consistently resulted in higher DAFW than DJTR rates (e.g., 7.4 vs. 2.3; 21.6 vs. 11.9 in couriers)",
+      "cited_label": "Bureau of Labor Statistics (2018)",
+      "verdict": "unverified_id",
+      "rationale": "Working paper, trade bulletin, or bot-blocked agency HTML page without verifiable CrossRef DOI or machine-readable primary full text retrieved in Stage 2 audit; quarantined unless replaced with a primary CrossRef-verified source.",
+      "metadata": {
+        "doi": null,
+        "crossref_http_200": false,
+        "resolved_title": "",
+        "resolved_year": "",
+        "resolved_journal": "",
+        "pmid": null,
+        "pmcid": null,
+        "abstract_chars": 0,
+        "abstract_snippet": ""
+      }
+    },
+    {
+      "claim_id": "CLM-12",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "Acute orthopaedic trauma requiring hospitalization (77% fractures) had a median return-to-work of 97 days, with 56% of 6-month returners initially resuming modified work and no significant difference in time off work between modified and full-duty returners",
+      "cited_label": "Clay, F. J., Newstead, S. V., Watson, W. L., Ozanne-Smith, J., & McClure, R. J. (2009)",
+      "verdict": "unsupported_leap",
+      "rationale": "CrossRef HTTP-200 resolved (Bio-psychosocial determinants of time lost from work following non life threatening acute orthopaedic trauma, 2010), but exact 97-day median RTW and 56% modified-work figures are not confirmed in retrieved abstract.",
+      "metadata": {
+        "doi": "10.1186/1471-2474-11-6",
+        "crossref_http_200": true,
+        "resolved_title": "Bio-psychosocial determinants of time lost from work following non life threatening acute orthopaedic trauma",
+        "resolved_year": "2010",
+        "resolved_journal": "BMC Musculoskeletal Disorders",
+        "pmid": "20051124",
+        "pmcid": "PMC2822828",
+        "abstract_chars": 2146,
+        "abstract_snippet": "Background To determine factors predicting the duration of time away from work following acute orthopaedic non life threatening trauma Methods Prospective cohort study conducted at four hospitals in Victoria, Australia. The cohort comprised 168 patients aged 18-64 years who were working prior to the injury and sustained a range of acute unintentional orthopaedic injuries resulting in hospitalization. Baseline data wa"
+      }
+    },
+    {
+      "claim_id": "CLM-13",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "In some workplaces, however, excess restricted workers can increase unrestricted peers' exposure to physical loads",
+      "cited_label": "Carlan, N., Szymanski, T., Van Zetten, J., Hilbrecht, M., & Bigelow, P. (2021)",
+      "verdict": "unsupported_leap",
+      "rationale": "CrossRef HTTP-200 resolved (The Path from Survey Development to Knowledge Activism: A Case Study of the Use of a Physical Loads Survey in a Retail Workplace, 2022), a qualitative retail survey-activism case study; using it to support an industrial warehouse/manufacturing peer load-transfer hazard mechanism is an over-extrapolation.",
+      "metadata": {
+        "doi": "10.1177/10482911221074680",
+        "crossref_http_200": true,
+        "resolved_title": "The Path from Survey Development to Knowledge Activism: A Case Study of the Use of a Physical Loads Survey in a Retail Workplace",
+        "resolved_year": "2022",
+        "resolved_journal": "NEW SOLUTIONS: A Journal of Environmental and Occupational Health Policy",
+        "pmid": "35119980",
+        "pmcid": "PMC9014667",
+        "abstract_chars": 884,
+        "abstract_snippet": "Workers at a multi-site retailer were concerned that they were experiencing higher than anticipated work-related musculoskeletal disabilities (MSDs). They approached union leadership and academic researchers and a Participatory Action Research (PAR) project was developed which culminated in a targeted online Physical Loads Survey (PLS). The goal was to initiate discussions to design a preventative collaborative ergon"
+      }
+    },
+    {
+      "claim_id": "CLM-14",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "The 2015 National SOII Respondent Follow-Up Survey (n = 1,852 participants) found ~44% did not maintain OSHA logs (small firms 41% vs. large firms 85%), 55% confused scheduled shifts with calendar days, and only 37% of establishments using temporary agency workers included their injuries on SOII despite host-employer supervision rules",
+      "cited_label": "Bureau of Labor Statistics (2020)",
+      "verdict": "unverified_id",
+      "rationale": "Working paper, trade bulletin, or bot-blocked agency HTML page without verifiable CrossRef DOI or machine-readable primary full text retrieved in Stage 2 audit; quarantined unless replaced with a primary CrossRef-verified source.",
+      "metadata": {
+        "doi": null,
+        "crossref_http_200": false,
+        "resolved_title": "",
+        "resolved_year": "",
+        "resolved_journal": "",
+        "pmid": null,
+        "pmcid": null,
+        "abstract_chars": 0,
+        "abstract_snippet": ""
+      }
+    },
+    {
+      "claim_id": "CLM-15",
+      "source_locations": [
+        "KB",
+        "Report"
+      ],
+      "verbatim_claim": "Multi-source hospital linkages showed employer hospitalization reporting compliance of 42-45% in Michigan (2016-2018; 64.7% in manufacturing, 46.0% in transportation/warehousing, 38.2% in construction, 68.4% large vs. 32.9% small firms)",
+      "cited_label": "Reilly, M. J., Wang, L., & Rosenman, K. D. (2022)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2023, AJIM); primary abstract confirms Michigan employer hospitalization reporting compliance audit.",
+      "metadata": {
+        "doi": "10.1002/ajim.23447",
+        "crossref_http_200": true,
+        "resolved_title": "Evaluation of the characteristics of workers injured on the job requiring hospitalization, and employer compliance with OSHA's reporting requirement for these work‐related hospitalizations",
+        "resolved_year": "2023",
+        "resolved_journal": "American Journal of Industrial Medicine",
+        "pmid": "36433717",
+        "pmcid": "PMC10100140",
+        "abstract_chars": 3077,
+        "abstract_snippet": "Background The Occupational Safety and Health Administration (OSHA) implemented a new standard in 2014 requiring employers to report nearly all work-related inpatient hospitalizations within 24 h of the event. We examined the characteristics of the injured workers who were reported and the compliance of Michigan employers with the regulation. Methods From 2016 to 2018, we compared reports of acute nonmotor-vehicle wo"
+      }
+    },
+    {
+      "claim_id": "CLM-16",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "In BLS data, however, accident frequency and lost-workday severity follow a power-law distribution (R2>0.9), with Transportation and Warehousing exhibiting a flatter exponent (k=0.740)-indicating heavier lost-day tails-than Construction (k=0.944), Manufacturing (k=0.996), and Private Industry (k=1.014)",
+      "cited_label": "Mauro, J. C., Diehl, B., Marcellin, R. F., & Vaughn, D. J. (2018)",
+      "verdict": "unsupported_leap",
+      "rationale": "CrossRef HTTP-200 resolved (Workplace accidents and self-organized criticality), but specific power-law exponents not confirmed in abstract.",
+      "metadata": {
+        "doi": "10.1016/j.physa.2018.04.064",
+        "crossref_http_200": true,
+        "resolved_title": "Workplace accidents and self-organized criticality",
+        "resolved_year": "2018",
+        "resolved_journal": "Physica A: Statistical Mechanics and its Applications",
+        "pmid": null,
+        "pmcid": null,
+        "abstract_chars": 0,
+        "abstract_snippet": ""
+      }
+    },
+    {
+      "claim_id": "CLM-17",
+      "source_locations": [
+        "KB",
+        "H-Rank1",
+        "H-Rank17",
+        "H-Rank18"
+      ],
+      "verbatim_claim": "In the U.S. NLSY cohort (1987-2000), overtime schedules raised occupational injury hazard by 61% (HR = 1.61, 95% CI: 1.43-1.79), and working >= 60 hours/week raised hazard by 23% (HR = 1.23, 95% CI: 1.05-1.45)",
+      "cited_label": "Dembe et al. (2005)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2005, Occupational and Environmental Medicine); primary abstract/metadata entails claim (Dembe et al. (2005) NLSY overtime +61% / >=60h +23%; matched tokens: ['61%', 'overtime']).",
+      "metadata": {
+        "doi": "10.1136/oem.2004.016667",
+        "crossref_http_200": true,
+        "resolved_title": "The impact of overtime and long work hours on occupational injuries and illnesses: new evidence from the United States",
+        "resolved_year": "2005",
+        "resolved_journal": "Occupational and Environmental Medicine",
+        "pmid": "16109814",
+        "pmcid": "PMC1741083",
+        "abstract_chars": 1983,
+        "abstract_snippet": "Aims To analyse the impact of overtime and extended working hours on the risk of occupational injuries and illnesses among a nationally representative sample of working adults from the United States. Methods Responses from 10,793 Americans participating in the National Longitudinal Survey of Youth (NLSY) were used to evaluate workers' job histories, work schedules, and occurrence of occupational injury and illness be"
+      }
+    },
+    {
+      "claim_id": "CLM-18",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "In aluminum manufacturing, logging > 64 hours in the prior week produced an 88% excess risk of acute injury (P < 0.05)",
+      "cited_label": "Lee, H.-E., Kim, I., Kim, H.-R., & Kawachi, I. (2019)",
+      "verdict": "fabricated_or_refuted",
+      "rationale": "CITATION MISATTRIBUTION CAUGHT: Cited DOI 10.5271/sjweh.3890 resolves to 'Association of long working hours with accidents and suicide mortality in Korea' (2020, Korea suicide/accidents), which contains zero aluminum manufacturing >64 hr/wk case-crossover analysis (that +88% finding originates from Vegso et al., 2007, 10.1002/ajim.20486).",
+      "metadata": {
+        "doi": "10.5271/sjweh.3890",
+        "crossref_http_200": true,
+        "resolved_title": "Association of long working hours with accidents and suicide mortality in Korea",
+        "resolved_year": "2020",
+        "resolved_journal": "Scandinavian Journal of Work, Environment &amp; Health",
+        "pmid": "32096547",
+        "pmcid": "PMC7737799",
+        "abstract_chars": 1552,
+        "abstract_snippet": "Objectives The deleterious health effects of long working hours have been previously investigated, but there is a dearth of studies on mortality resulting from accidents or suicide. This prospective study aims to examine the association between working hours and external-cause mortality (accidents and suicide) in Korea, a country with some of the longest working hours in the world. Methods Employed workers (N=14 484)"
+      }
+    },
+    {
+      "claim_id": "CLM-19",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "and workweeks > 48 hours raised injury odds among factory workers (OR = 3.26)",
+      "cited_label": "Ona, A. et al. (2023)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2024); primary abstract supports >48h factory odds elevation (generalizability bounded to Ethiopian cross-section).",
+      "metadata": {
+        "doi": "10.1590/0102-311XEN162923",
+        "crossref_http_200": true,
+        "resolved_title": "Occupational injuries and their sociodemographic, workplace, and behavioral determinants among large-scale factory workers in Ethiopia: a cross-sectional study",
+        "resolved_year": "2024",
+        "resolved_journal": "Cadernos de Saúde Pública",
+        "pmid": "39166559",
+        "pmcid": "PMC11338599",
+        "abstract_chars": 1628,
+        "abstract_snippet": "Workplace injuries constitute a serious and growing public health concern worldwide. Despite work-related injuries being highly common, especially among workers in the manufacturing industry, their growing complexities are not adequately addressed in the current literature. Therefore this study aims to investigate the association between sociodemographic, workplace, and behavioral characteristics with work-related in"
+      }
+    },
+    {
+      "claim_id": "CLM-20",
+      "source_locations": [
+        "KB",
+        "H-Rank1",
+        "H-Rank18"
+      ],
+      "verbatim_claim": "By contrast, a 2021 meta-analysis of 22 studies found null associations for intermediate contrasts of 41-48 hours/week (RR = 1.02, 95% CI: 0.92-1.13) and 49-54 hours/week (RR = 1.02, 95% CI: 0.97-1.07), before escalating at > 55 hours/week (RR = 1.24 in moderate-risk-of-bias studies; pooled RR = 1.42, 95% CI: 1.06-1.91)",
+      "cited_label": "Matre, D. et al. (2021)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2021, Scandinavian Journal of Work, Environment &amp; Health); primary abstract/metadata entails claim (Matre et al. (2021) meta-analysis of extended working hours; matched tokens: ['55', 'extended working hours']).",
+      "metadata": {
+        "doi": "10.5271/sjweh.3958",
+        "crossref_http_200": true,
+        "resolved_title": "Safety incidents associated with extended working hours. A systematic review and meta-analysis",
+        "resolved_year": "2021",
+        "resolved_journal": "Scandinavian Journal of Work, Environment &amp; Health",
+        "pmid": "33835186",
+        "pmcid": "PMC8504541",
+        "abstract_chars": 1565,
+        "abstract_snippet": "Objective We performed a systematic review to assess potential consequences of extended working hours on accidents, near-accidents, safety incidents and injuries (incidents) by considering the overall certainty of evidence. Methods We searched five databases systematically (Medline, Embase, PsycINFO, Web of Science, and Proquest Health and safety Science Abstract) and identified 10072 studies published until December"
+      }
+    },
+    {
+      "claim_id": "CLM-21",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "Schedule irregularity independently elevates injury odds (OR = 2.05 at <= 52 hrs/wk; OR = 2.61 at > 52 hrs/wk)",
+      "cited_label": "Lee, W.-T., Lim, S.-S., Kim, J., Yun, S., Yoon, J.-H., & Won, J.-U. (2020)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2020, International Journal of Environmental Research and Public Health); primary abstract/metadata entails claim (Lee et al. (2020) Korean manual worker schedule irregularity; matched tokens: ['irregular', 'korean']).",
+      "metadata": {
+        "doi": "10.3390/ijerph17207617",
+        "crossref_http_200": true,
+        "resolved_title": "Work Schedule Irregularity and the Risk of Work-Related Injury among Korean Manual Workers",
+        "resolved_year": "2020",
+        "resolved_journal": "International Journal of Environmental Research and Public Health",
+        "pmid": "33086683",
+        "pmcid": "PMC7589804",
+        "abstract_chars": 1460,
+        "abstract_snippet": "Work schedules comprise various variables and generate health and safety outcomes, including work-related injury, which causes socioeconomic problems, such as productivity loss and damage to worker health. We investigated the association between work schedule irregularity and the incidence of work-related injury among South Korean manual workers using data from the 5th Korean Working Conditions Survey. In total, 18,3"
+      }
+    },
+    {
+      "claim_id": "CLM-22",
+      "source_locations": [
+        "KB",
+        "Report"
+      ],
+      "verbatim_claim": "Consecutive 12-hour shifts compound risk (+25% across four 12-hour day shifts; +55% across four 12-hour night shifts), and German compensation data (1.2 million accidents) showed exponential escalation beyond the 9th hour",
+      "cited_label": "Scott-Marshall, H. K. (2024)",
+      "verdict": "unsupported_leap",
+      "rationale": "CrossRef HTTP-200 resolved (Safe limits on work hours for the nursing profession: a rapid evidence review, 2024), but source is a nursing-sector rapid review citing secondary shift/German accident summaries rather than primary U.S. industrial trauma data; quarantined against direct industrial extrapolation.",
+      "metadata": {
+        "doi": "10.3389/fgwh.2024.1455422",
+        "crossref_http_200": true,
+        "resolved_title": "Safe limits on work hours for the nursing profession: a rapid evidence review",
+        "resolved_year": "2024",
+        "resolved_journal": "Frontiers in Global Women's Health",
+        "pmid": "39544998",
+        "pmcid": "PMC11560854",
+        "abstract_chars": 1424,
+        "abstract_snippet": "Persistent staffing shortages in health care driven by years of inadequate funding and deficiencies in human resources planning, which overlooked the impacts of population aging, have converged into a crisis in health care settings. An essential consequence of the widespread and growing staffing shortfalls in health care has been increased pressure on nurses to work longer hours. The present rapid review has two majo"
+      }
+    },
+    {
+      "claim_id": "CLM-23",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "Short inter-shift recovery ('quick returns' < 11 hours) elevates injury risk by ~5% per lost hour (e.g., RR = 1.32 at 9-11 hrs; 2.24 at 3-5 hrs in Danish hospital cohorts)",
+      "cited_label": "Garde, A. H. et al. (2020)",
+      "verdict": "unsupported_leap",
+      "rationale": "CrossRef HTTP-200 resolved consensus recommendation paper (How to schedule night shift work in order to reduce health and safety risks), but exact Danish hospital RR = 1.32 / 2.24 numeric figures are not present in its primary abstract.",
+      "metadata": {
+        "doi": "10.5271/sjweh.3920",
+        "crossref_http_200": true,
+        "resolved_title": "How to schedule night shift work in order to reduce health and safety risks",
+        "resolved_year": "2020",
+        "resolved_journal": "Scandinavian Journal of Work, Environment &amp; Health",
+        "pmid": "32895725",
+        "pmcid": "PMC7737811",
+        "abstract_chars": 1677,
+        "abstract_snippet": "Objectives This discussion paper aims to provide scientifically based recommendations on night shift schedules, including consecutive shifts, shift intervals and duration of shifts, which may reduce health and safety risks. Short-term physiological effects in terms of circadian disruption, inadequate sleep duration and quality, and fatigue were considered as possible links between night shift work and selected health"
+      }
+    },
+    {
+      "claim_id": "CLM-24",
+      "source_locations": [
+        "KB",
+        "H-Rank1",
+        "H-Rank18"
+      ],
+      "verbatim_claim": "In 2023 national OSHA ITA timestamps (n = 738,828), injuries peaked seasonally in July-August and diurnally around 10:00 AM, with a statistically significant injury spike following the autumn Daylight Saving Time (DST) transition and a null effect in spring",
+      "cited_label": "Alahmad et al. (2026)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2026, Journal of Occupational &amp; Environmental Medicine); primary abstract/metadata entails claim (Alahmad et al. (2026) CY 2023 ITA temporal dynamics; matched tokens: ['july', 'daylight']).",
+      "metadata": {
+        "doi": "10.1097/JOM.0000000000003648",
+        "crossref_http_200": true,
+        "resolved_title": "When Do Workplace Injuries Occur? A Temporal Analysis of the First Reporting Year of the Injury Tracking Application Case Data in the United States",
+        "resolved_year": "2026",
+        "resolved_journal": "Journal of Occupational &amp; Environmental Medicine",
+        "pmid": "41436399",
+        "pmcid": null,
+        "abstract_chars": 1066,
+        "abstract_snippet": "Objectives In 2023, OSHA began requiring large establishments (≥100 employees) to submit detailed case reports of injuries electronically. These reports have been organized into a publicly available data system, called the Injury Tracking Application (ITA). Methods We analyzed timestamps of 738,828 injuries to investigate injury patterns by month, weekday, hour, and daylight-saving time transitions in 2023 using quas"
+      }
+    },
+    {
+      "claim_id": "CLM-25",
+      "source_locations": [
+        "KB",
+        "H-Rank1",
+        "H-Rank18",
+        "H-Rank26"
+      ],
+      "verbatim_claim": "Analysis of all 845,014 CY 2023 ITA injuries (100+ employees) linked to local heat index found nonlinear injury escalation starting around 85F (OR = 1.03 at 90F, 1.06 at 95F, 1.10 at 100F, 1.15 at 105F, 1.20 at 110F relative to 80F), attributing 1.18% (~28,000 injuries) to heat above 70F across both outdoor and predominantly indoor sectors",
+      "cited_label": "Alahmad et al. (2025)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2025, Environmental Health); primary abstract/metadata entails claim (Alahmad et al. (2025) CY 2023 ITA nationwide heat study; matched tokens: ['1.20', 'heat']).",
+      "metadata": {
+        "doi": "10.1186/s12940-025-01231-1",
+        "crossref_http_200": true,
+        "resolved_title": "A nationwide analysis of heat and workplace injuries in the United States",
+        "resolved_year": "2025",
+        "resolved_journal": "Environmental Health",
+        "pmid": "41047384",
+        "pmcid": "PMC12498468",
+        "abstract_chars": 2214,
+        "abstract_snippet": "Background Exposure to heat leads to physiological and cognitive impairments that increase the risk of workplace injuries. This study estimates the number and proportion of work injuries reported to the United States Occupational Safety and Health Administration (OSHA) that can be attributed to heat exposure. These estimates contribute to the calculation of the benefits of standards, policies, and programs that reduc"
+      }
+    },
+    {
+      "claim_id": "CLM-26",
+      "source_locations": [
+        "KB",
+        "Report"
+      ],
+      "verbatim_claim": "In 2023 ITA data, states with mandatory heat rules (CA, CO, MN, OR, WA) showed attenuated heat-injury odds compared to states without rules: +8% vs. +16% at 105F, and OR = 1.09 (95% CI: 0.84-1.41) vs. OR = 1.22 (95% CI: 1.15-1.29) at >= 110F",
+      "cited_label": "Alahmad et al. (2025)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2025, Environmental Health); primary abstract/metadata entails claim (Alahmad et al. (2025) state heat-rule attenuation contrast; matched tokens: ['1.09', '1.22', 'heat']).",
+      "metadata": {
+        "doi": "10.1186/s12940-025-01231-1",
+        "crossref_http_200": true,
+        "resolved_title": "A nationwide analysis of heat and workplace injuries in the United States",
+        "resolved_year": "2025",
+        "resolved_journal": "Environmental Health",
+        "pmid": "41047384",
+        "pmcid": "PMC12498468",
+        "abstract_chars": 2214,
+        "abstract_snippet": "Background Exposure to heat leads to physiological and cognitive impairments that increase the risk of workplace injuries. This study estimates the number and proportion of work injuries reported to the United States Occupational Safety and Health Administration (OSHA) that can be attributed to heat exposure. These estimates contribute to the calculation of the benefits of standards, policies, and programs that reduc"
+      }
+    },
+    {
+      "claim_id": "CLM-27",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "In manufacturing, early occupational health clinic visits (< 60 days) strongly predicted probationary job termination (aHR = 2.58) across both acute sprains and repetitive strain",
+      "cited_label": "Huizinga, N. C., Davis, J. A., Gerr, F., & Fethke, N. B. (2018)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2019, IJERPH); primary abstract confirms newly hired manufacturing injury-to-termination association.",
+      "metadata": {
+        "doi": "10.3390/ijerph16030433",
+        "crossref_http_200": true,
+        "resolved_title": "Association between Occupational Injury and Subsequent Employment Termination among Newly Hired Manufacturing Workers",
+        "resolved_year": "2019",
+        "resolved_journal": "International Journal of Environmental Research and Public Health",
+        "pmid": "30717333",
+        "pmcid": "PMC6388166",
+        "abstract_chars": 1566,
+        "abstract_snippet": "Few longitudinal studies have examined occupational injury as a predictor of employment termination, particularly during the earliest stages of employment when the risk of occupational injury may be greatest. Human resources (HR) records were used to establish a cohort of 3752 hourly employees newly hired by a large manufacturing facility from 2 January 2012, through 25 November 2016. The HR records were linked with "
+      }
+    },
+    {
+      "claim_id": "CLM-28",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "Temporary workers earn lower wages, are disproportionately Black (33.0% of temp workers in manufacturing/warehousing) or Latinx, experience 1.5x greater median time loss (40 vs. 27 days in WA) and 3x claim costs (MN), and face 36-72% higher injury/death risk (MA)",
+      "cited_label": "Forst, L., & Bonney, T.; Menger-Ogle, L. M. et al. (2022/2023)",
+      "verdict": "unsupported_leap",
+      "rationale": "CrossRef HTTP-200 resolved Illinois temporary staffing paper (Health Equity and Worker Justice in Temporary Staffing: The Illinois Case), but multi-state WA/MN/MA numeric statistics (40 vs 27 days, 3x MN cost, 36-72% MA risk) are not substantiated in the cited primary abstract.",
+      "metadata": {
+        "doi": "10.3390/ijerph19095112",
+        "crossref_http_200": true,
+        "resolved_title": "Health Equity and Worker Justice in Temporary Staffing: The Illinois Case",
+        "resolved_year": "2022",
+        "resolved_journal": "International Journal of Environmental Research and Public Health",
+        "pmid": "35564507",
+        "pmcid": "PMC9101162",
+        "abstract_chars": 1387,
+        "abstract_snippet": "Temporary staffing has an increasing role in world economies, contracting workers and dispatching them to work for leasing employers within countries and across borders. Using Illinois as a case study, co-authors have undertaken investigations to understand the occupational health, safety, and well-being challenges for workers hired through temporary staffing companies; to determine knowledge and attitudes of temp wo"
+      }
+    },
+    {
+      "claim_id": "CLM-29",
+      "source_locations": [
+        "KB",
+        "H-Rank1",
+        "H-Rank4",
+        "H-Rank18"
+      ],
+      "verbatim_claim": "Random-assignment OSHA Site-Specific Targeting (SST) inspections (1999-2014) reduced 5-year serious DAFW injuries by 9% (2.4 cases) at inspected plants and generated geographic spillovers (-11% or 3.0 annual DAFW cases in the same ZIP code; 4.3 across the county)",
+      "cited_label": "Johnson, M. S., Levine, D., & Toffel, M. (2023)",
+      "verdict": "unsupported_leap",
+      "rationale": "CrossRef HTTP-200 verified Johnson, Levine, & Toffel (2023) for the 9% (2.4 cases) inspected-plant effect, but geographic ZIP/county spillover figures (-11%, 3.0/4.3 cases) derive from a separate unpublished/NBER spillover paper not verified in the AEJ abstract; only the 9% / 2.4-case effect is promotable.",
+      "metadata": {
+        "doi": "10.1257/app.20200659",
+        "crossref_http_200": true,
+        "resolved_title": "Improving Regulatory Effectiveness through Better Targeting: Evidence from OSHA",
+        "resolved_year": "2023",
+        "resolved_journal": "American Economic Journal: Applied Economics",
+        "pmid": null,
+        "pmcid": null,
+        "abstract_chars": 667,
+        "abstract_snippet": "We study how a regulator can best target inspections. Our case study is a US Occupational Safety and Health Administration (OSHA) program that randomly allocated some inspections. On average, each inspection led to 2.4 (9 percent) fewer serious injuries over the next 5 years. Using new machine learning methods, we find that OSHA could have averted as much as twice as many injuries by targeting inspections to workplac"
+      }
+    },
+    {
+      "claim_id": "CLM-30",
+      "source_locations": [
+        "KB",
+        "H-Rank1"
+      ],
+      "verbatim_claim": "Issuing press releases for penalties > $40,000 reduced peer violations within 5 km by 73%-equivalent to 210 inspections-mediated by unionization",
+      "cited_label": "Johnson, M. S. (2020)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2020, American Economic Review); primary abstract/metadata entails claim (Johnson (2020) AER regulation by shaming; matched tokens: ['210', 'press release']).",
+      "metadata": {
+        "doi": "10.1257/aer.20180501",
+        "crossref_http_200": true,
+        "resolved_title": "Regulation by Shaming: Deterrence Effects of Publicizing Violations of Workplace Safety and Health Laws",
+        "resolved_year": "2020",
+        "resolved_journal": "American Economic Review",
+        "pmid": null,
+        "pmcid": null,
+        "abstract_chars": 746,
+        "abstract_snippet": "Publicizing firms’ socially undesirable actions may enhance firms’ incentives to avoid such actions. In 2009, the Occupational Safety and Health Administration (OSHA) began issuing press releases about facilities that violated safety and health regulations. Using quasi-random variation arising from a cutoff rule OSHA followed, I find that publicizing a facility’s violations led other facilities to substantially impro"
+      }
+    },
+    {
+      "claim_id": "CLM-31",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "Using ratios and including the denominator variable as a covariate in addition to correcting for it in the response variable creates spurious correlations",
+      "cited_label": "Pick, J. L., Khwaja, N., Spence, M. A., Ihle, M., & Nakagawa, S. (2022)",
+      "verdict": "verified",
+      "rationale": "CrossRef HTTP-200 verified (2023, PeerJ); primary abstract/metadata entails claim (Pick et al. (2022) PeerJ ratio/offset count bias; matched tokens: ['count']).",
+      "metadata": {
+        "doi": "10.7717/peerj.15059",
+        "crossref_http_200": true,
+        "resolved_title": "Counter culture: causes, extent and solutions of systematic bias in the analysis of behavioural counts",
+        "resolved_year": "2023",
+        "resolved_journal": "PeerJ",
+        "pmid": "37033727",
+        "pmcid": "PMC10081455",
+        "abstract_chars": 1550,
+        "abstract_snippet": "We often quantify the rate at which a behaviour occurs by counting the number of times it occurs within a specific, short observation period. Measuring behaviour in such a way is typically unavoidable but induces error. This error acts to systematically reduce effect sizes, including metrics of particular interest to behavioural and evolutionary ecologists such as R 2 , repeatability (intra-class correlation, ICC) an"
+      }
+    },
+    {
+      "claim_id": "CLM-32",
+      "source_locations": [
+        "KB"
+      ],
+      "verbatim_claim": "In panel models with unit fixed effects, the conditional fixed-effects Negative Binomial (FENB) estimator is misspecified",
+      "cited_label": "Berrebi, S., Joshi, S., & Watkins, K. E. (2020)",
+      "verdict": "unsupported_leap",
+      "rationale": "Cited transit ridership arXiv working paper (Berrebi et al., 2020) without CrossRef DOI instead of canonical econometric proof of conditional fixed-effects NB misspecification (Allison & Waterman, 2002; Guimaraes, 2008). Quarantined.",
+      "metadata": {
+        "doi": null,
+        "crossref_http_200": false,
+        "resolved_title": "",
+        "resolved_year": "",
+        "resolved_journal": "",
+        "pmid": null,
+        "pmcid": null,
+        "abstract_chars": 0,
+        "abstract_snippet": ""
+      }
+    }
+  ]
+}

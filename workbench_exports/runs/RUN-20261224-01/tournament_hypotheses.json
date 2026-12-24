@@ -1,0 +1,109 @@
+{
+  "run_id": "RUN-20261224-01",
+  "session_slug": "hardworking-quicksilver-caterpillar",
+  "workbench_project_url": "https://labs.google.com/science/workbench/projects/5bba50a0-e5bd-466a-8160-47b20d14a7e8",
+  "workbench_thread_url": "https://labs.google.com/science/workbench/projects/5bba50a0-e5bd-466a-8160-47b20d14a7e8/threads/d160a625-9987-4eca-9df4-492ecd0f6411",
+  "extracted_at_utc": "2026-12-24T19:12:00Z",
+  "provenance_status": "unverified_quarantine_until_audited",
+  "session_summary": {
+    "model": "Gemini 4 Neon",
+    "compute_tier": "Standard run (10 stages complete)",
+    "knowledge_base_sources_analyzed": 1888,
+    "total_ideas_explored": 48,
+    "high_potential_count": 0,
+    "non_viable_scored_count": 31,
+    "abandoned_count": 12,
+    "dropped_pre_writeup_count": 5,
+    "note_on_non_viable_rating": "Co-Scientist's internal verification reviewer rated all 31 scored proposals 3.0/5 (NON VIABLE) largely because the session-injected local DuckDB baseline GLM outputs (H1-H5) were referenced as settled priors without attached executable logs inside the Workbench virtual filesystem, alongside localized econometric/SQL defects flagged per proposal."
+  },
+  "top_5_distinct_mechanism_classes": [
+    {
+      "rank": 1,
+      "hypothesis_id": "H-Rank1",
+      "mechanism_class": "Fulfillment Scale Divergence",
+      "title": "Testing H1-H6 Industrial Injury Hypotheses Using Count-Offset GLMs",
+      "source_file": "cosci/run-1/non-viable/testing-h1-h6-industrial-injury-hypotheses-using-count-offse-fe15cd69.md",
+      "review_score": "3.0/5",
+      "tournament_record": "15 won, 0 lost, 3 drawn of 18",
+      "core_mechanism": "Partitions administrative OSHA ITA counts into three channels (worker-hour exposure, latent physical hazard, and organizational case-routing/reporting behavior), integrating H3 mega-fulfillment overexertion scale divergence (493110 vs 31-33 with leave-dominant-ein-out stress test), H1 site-scale DJTR absorption vs multi-plant ein MSD duration extension under fixed C=180 censoring, novel H6 out-of-state same-ein sister-site programmed-inspection spillover, H2 supra-linear overtime curvature >2,250 hrs/yr, H5 indoor July-August afternoon thermal-overtime synergy, and retiring naive single-year H4 Col_J=0 triggers via Gamma-Poisson frailty inversion.",
+      "proposed_test_and_falsification": "DuckDB SQL views + pyfixest.fepois + centered natural cubic splines + scipy.special.betainc ZT-RC-NB2. H3 falsified if within-ein or leave-dominant-ein-out MSD LN(emp) IRR <= 1.0 (p >= 0.05); H1 falsified if LN(ein_plant_count) shifts Federal SIR equally or p >= 0.05 on MSD D_tot; H2 falsified if f'(z) <= 0 or f''(z) <= 0 on [2250, 3000] or within MC noise floor; H5 falsified if afternoon HI85 x High_OT <= 0 (p >= 0.05); H6 falsified if t-2 pre-trend p < 0.05 or sister t+1..t+2 p >= 0.05.",
+      "reflection_critical_flaws": [
+        "Treated session-provided local DuckDB GLM summaries as verified Tier-A priors without attached logs and ranked untested H6 (#3) above H2 (#4) and H5 (#5).",
+        "Attributed negative cross-sectional H/E slope to unobservable worker-turnover dilution (redacted per HNC-07) when 10% classical multiplicative H_obs reporting noise alone induces negative slope under zero turnover.",
+        "H3 within-SOC estab x year x injury_type FE is algebraically saturated; H1 ZT-RC-NB2 template uses BHHH outer product instead of negative Hessian; H2 referenced Event_code_pred on 39-col CY 2025 data; Census ZCTA-to-county file lacks population weights."
+      ],
+      "pairwise_debate_takeaway": "Undefeated (15-0-3) because it delivered audited DuckDB SQL + executable Python templates, avoided gated/retired external weather/crosswalk feeds, and correctly modeled fixed C=180 combined-day censoring."
+    },
+    {
+      "rank": 4,
+      "hypothesis_id": "H-Rank4",
+      "mechanism_class": "Corporate Ownership Transitions",
+      "title": "Track Building Ownership Changes to Separate Corporate Governance From Building Physics",
+      "source_file": "cosci/run-1/non-viable/track-building-ownership-changes-to-separate-corporate-gover-11716c03.md",
+      "review_score": "3.0/5",
+      "tournament_record": "9 won, 6 lost, 9 drawn of 24",
+      "core_mechanism": "Exploits mandatory CY 2019-2025 Form 300A ein reporting (84 FR 380) to track invariant physical buildings (normalized_street_address, zip_code, naics4) undergoing simultaneous ein and company_name transitions (Jaccard < 0.35), holding building physics constant while varying corporate parent safety governance.",
+      "proposed_test_and_falsification": "Stacked-cohort site-FE Poisson QMLE (e = -2..+2, omitted e = -1) interacting event time with DeltaParentDART and DeltaParentDJTRShare vs same-name ein-switch placebo and Federal SIR. Falsified if e = -2 pre-trend p < 0.05, same-name placebo shifts p < 0.05, or post-transition convergence slope <= 0.",
+      "reflection_critical_flaws": [
+        "[CRITICAL] Mechanical regression-to-the-mean endogeneity: target site's noisy e=-1 realization enters DeltaZ_ic negatively while e=-1 is the omitted baseline, causing spurious convergence and pre-trends under i.i.d. Poisson noise.",
+        "Overclaimed H1, H2, and H5 as confirmed despite failed frozen prongs (p = 0.92, 0.24, 0.79)."
+      ],
+      "pairwise_debate_takeaway": "Conceptually sharp building-vs-parent identification (9-6-9), invalidated mathematically by e=-1 baseline-contrast endogeneity."
+    },
+    {
+      "rank": 17,
+      "hypothesis_id": "H-Rank17",
+      "mechanism_class": "Statutory Censoring & Budget Splitting",
+      "title": "Auditing Severe Lost-Workday Injury Dynamics Using ZTRC-NB2 Models and H1-H6 Hypotheses",
+      "source_file": "cosci/run-1/non-viable/auditing-severe-lost-workday-injury-dynamics-using-ztrc-nb2-5638c7a9.md",
+      "review_score": "3.0/5",
+      "tournament_record": "6 won, 6 lost, 2 drawn of 14",
+      "core_mechanism": "Audits statutory 180-calendar-day combined-cap censoring and DAFW/DJTR budget splitting (29 CFR 1904.7(b)(3)(vii) and (b)(4)(xi)), paired with daily gridMET 4-km county heat-index Estab x Year x Month x DOW FE Poisson and Federal SIR-to-citation reconciliation.",
+      "proposed_test_and_falsification": "Non-parametric P(D_tot >= 180) + heteroscedastic ZTRC-NB2 stacked M-estimation across 2381 vs 493110; daily >=90F afternoon vs morning placebo FE Poisson. Falsified if P(D_tot >= 180) shows no sector gap (p >= 0.05) or afternoon Heat x High_OT <= 0.",
+      "reflection_critical_flaws": [
+        "[CRITICAL] Mathematically false OFFSET(LN(E)) error-decoupling theorem: ln(E) + beta*ln(H/E) is algebraically identical to ln(H) + (beta-1)*ln(H/E) with identical log-likelihood and SEs, while classical error in E still leaks onto H/E.",
+        "Contradicted CY 2019 mandatory ein start date by claiming full CY 2016-2025 ein coverage."
+      ],
+      "pairwise_debate_takeaway": "Strong regulatory precision and daily weather shock design (6-6-2), penalized heavily for the false algebraic OFFSET(LN(E)) theorem."
+    },
+    {
+      "rank": 18,
+      "hypothesis_id": "H-Rank18",
+      "mechanism_class": "Selective Coding Distortion",
+      "title": "Corporate Scale Causes Narrative Minimalism and Structured Code Distortion in Injury Reports",
+      "source_file": "cosci/run-1/non-viable/corporate-scale-causes-narrative-minimalism-and-structured-c-10de224f.md",
+      "review_score": "3.0/5",
+      "tournament_record": "0 won, 7 lost of 7",
+      "core_mechanism": "Hypothesizes that larger multi-plant ein corporate networks compress Form 301 incident narratives and use generic HR job titles ('Associate', 'Team Member') on MSD/DJTR cases, selectively inflating NIOCCS SOC_code = 9999 (14.57%) and low-confidence SOC rates while leaving acute trauma coding intact.",
+      "proposed_test_and_falsification": "pyfixest.fepois on unclassified MSD/DJTR SOC counts + within-estab-year LPM + Leave-One-Parent-Out + CY 2025 holdout.",
+      "reflection_critical_flaws": [
+        "[CRITICAL] Broken causal mechanism: per OSHA ITA dictionary, NIOCCS assigns SOC_code strictly from job_title and NAICS (not incident narratives New_nar_*); job_title reflects pre-injury HRIS role sorting rather than post-injury narrative suppression.",
+        "Circular case_class definition (regex ACUTE_TRAUMA vs unconditional is_djtr) mechanically shunts terse narratives out of acute trauma; lacked SUEST cross-equation covariance."
+      ],
+      "pairwise_debate_takeaway": "High novelty score (4/5) for surveillance-distortion framing, but 0-7-0 due to NIOCCS input-field error and circular classification."
+    },
+    {
+      "rank": 26,
+      "hypothesis_id": "H-Rank26",
+      "mechanism_class": "Statutory Right-Censoring Bias",
+      "title": "Correcting 180-Day Statutory Right-Censoring Bias in OSHA Injury Duration Models",
+      "source_file": "cosci/run-1/non-viable/correcting-180-day-statutory-right-censoring-bias-in-osha-in-dc247ec5.md",
+      "review_score": "3.0/5",
+      "tournament_record": "9 won, 9 lost, 6 drawn of 24",
+      "core_mechanism": "Quantifies differential truncation bias from OSHA's 180-calendar-day combined statutory cap (42,984 DAFW and 30,194 DJTR top-coded cases) across heavy-tailed specialty trades (2381) vs warehousing (493110) and manufacturing (31-33), distinguishing genuine recovery extension from combined-cap budget shifting.",
+      "proposed_test_and_falsification": "Heteroscedastic ZTRC-NB2 + heteroscedastic Right-Censored Log-Normal AFT + P(D_tot >= 180) logit with stacked M-estimation two-way CGM SEs; plus H3 top-3-ein exclusion and H2 lagged H_{t-1}/E_{t-1} proxy.",
+      "reflection_critical_flaws": [
+        "Framed unverified baseline H1-H5 estimates as direct completed evidence without attached Workbench logs.",
+        "Ranking inconsistencies against frozen falsification prongs (ranked H1 #2 despite p = 0.92 on DJTR share)."
+      ],
+      "pairwise_debate_takeaway": "Solid 9-9-6 record for Log-Normal AFT tail robustness and lagged-H/E plus top-3-ein robustness designs."
+    }
+  ],
+  "dead_branch_and_abandoned_summary": [
+    "All 31 scored proposals (#1-#31 in non-viable/) received 3.0/5 and NON VIABLE due to unattached baseline scripts and localized econometric flaws (e=-1 regression-to-the-mean in #4, false OFFSET(LN(E)) decoupling in #17, NIOCCS narrative misattribution in #18).",
+    "Duplicate generic count-offset frameworks (#32, #33, #35, #36, #39, #40 in abandoned/) eliminated for lacking executable specifications beyond #1/#2/#3/#5.",
+    "Naive right-censored NB2 (#34) eliminated in favor of ZTRC-NB2 / Log-Normal AFT M-estimation variants (#17, #26).",
+    "Unfocused 4-competitor churn/threshold bundles (#37, #42) and OIICS transition / three-era decompositions (#38, #43) pruned for weaker identification.",
+    "Restricted-Duty Load-Transfer Cascade (#41) eliminated because worker-level shift/crew assignments are permanently unavailable in public Form 300/301 disclosures (HNC-07)."
+  ]
+}

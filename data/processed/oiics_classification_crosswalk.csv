@@ -1,0 +1,95 @@
+oiics_dimension,code_pred,title_pred,assigned_bucket,n_2023,n_2024,n_total
+Event,71,Overexertion involving outside sources,Overexertion_Repetitive_BodilyReaction,197889,0,197889
+Event,71,Overexertion while moving or manipulating external object(s),Overexertion_Repetitive_BodilyReaction,0,162352,162352
+Event,62,Struck by object or equipment,Acute_Contact_Falls_Transport,139082,0,139082
+Event,,,No_OIICS_Pred,85324,40206,125530
+Event,66,Contact with non-running objects or equipment,Acute_Contact_Falls_Transport,0,112726,112726
+Event,42,Falls on same level,Acute_Contact_Falls_Transport,99837,0,99837
+Event,43,"Slip, trip, stumble or fall on same level",Acute_Contact_Falls_Transport,0,88678,88678
+Event,55,Exposure to harmful substances,Other_or_Unclassified_Event,0,76982,76982
+Event,55,Exposure to other harmful substances,Other_or_Unclassified_Event,64695,0,64695
+Event,63,Struck against object or equipment,Acute_Contact_Falls_Transport,55422,0,55422
+Event,64,"Struck by propelled, falling, or suspended object",Acute_Contact_Falls_Transport,0,54649,54649
+Event,73,Other exertions or bodily reactions,Overexertion_Repetitive_BodilyReaction,49489,0,49489
+Event,73,Bodily position and motion,Overexertion_Repetitive_BodilyReaction,0,35975,35975
+Event,64,Caught in or compressed by equipment or objects,Acute_Contact_Falls_Transport,31520,0,31520
+Event,11,Violent acts by other person,Acute_Contact_Falls_Transport,0,25867,25867
+Event,11,Intentional injury by person,Acute_Contact_Falls_Transport,25558,0,25558
+Event,72,Repetitive motions involving microtasks,Overexertion_Repetitive_BodilyReaction,24422,0,24422
+Event,41,Slip or trip without fall,Acute_Contact_Falls_Transport,22265,0,22265
+Event,26,Roadway incidents involving motorized land vehicle,Acute_Contact_Falls_Transport,12027,10026,22053
+Event,43,Falls to lower level,Acute_Contact_Falls_Transport,21812,0,21812
+Event,53,Exposure to temperature extremes,Other_or_Unclassified_Event,10750,8232,18982
+Event,72,Repetitive microtasks,Overexertion_Repetitive_BodilyReaction,0,18160,18160
+Event,65,"Struck, caught, or compressed by running powered equipment",Acute_Contact_Falls_Transport,0,15384,15384
+Event,52,Exposure to radiation and noise,Other_or_Unclassified_Event,6473,4690,11163
+Event,66,Rubbed or abraded by friction or pressure,Acute_Contact_Falls_Transport,11125,0,11125
+Event,41,Fall to lower level,Acute_Contact_Falls_Transport,0,10576,10576
+Event,27,Nonroadway incidents involving motorized land vehicles,Acute_Contact_Falls_Transport,5794,3883,9677
+Event,13,Animal and insect related incidents,Acute_Contact_Falls_Transport,9587,0,9587
+Event,12,Injury by person--unintentional or intent unknown,Acute_Contact_Falls_Transport,9433,0,9433
+Event,62,Contact with animals,Acute_Contact_Falls_Transport,0,8527,8527
+Event,61,"Contact with other person, nonviolent or intent unknown",Acute_Contact_Falls_Transport,0,4957,4957
+Event,24,Pedestrian vehicular incidents,Acute_Contact_Falls_Transport,3737,0,3737
+Event,25,Pedestrian incidents involving motorized land vehicles,Acute_Contact_Falls_Transport,0,2529,2529
+Event,51,Exposure to electricity,Other_or_Unclassified_Event,979,835,1814
+Event,21,Aircraft incidents,Acute_Contact_Falls_Transport,931,797,1728
+Event,57,Exposure to stressful environment without other event,Other_or_Unclassified_Event,0,1599,1599
+Event,44,Jumps to lower level,Acute_Contact_Falls_Transport,1375,0,1375
+Event,24,Non-motorized transport incidents,Acute_Contact_Falls_Transport,0,466,466
+Event,32,Explosions,Acute_Contact_Falls_Transport,316,0,316
+Event,31,Fires,Acute_Contact_Falls_Transport,296,0,296
+Event,67,"Rubbed, abraded, or jarred by vibration",Acute_Contact_Falls_Transport,288,0,288
+Event,54,Exposure to air and water pressure change,Other_or_Unclassified_Event,144,106,250
+Event,23,Animal and other non-motorized vehicle transportation incidents,Acute_Contact_Falls_Transport,241,0,241
+Event,31,Explosions,Acute_Contact_Falls_Transport,0,185,185
+Event,32,Fires (without explosions),Acute_Contact_Falls_Transport,0,145,145
+Event,63,"Collapse, engulfment",Acute_Contact_Falls_Transport,0,47,47
+Event,25,Water vehicle incidents,Acute_Contact_Falls_Transport,41,0,41
+Event,65,"Struck, caught, or crushed in collapsing structure, equipment, or material",Acute_Contact_Falls_Transport,29,0,29
+Event,22,Rail vehicle incidents,Acute_Contact_Falls_Transport,27,0,27
+Event,56,"Exposure to oxygen deficiency, n.e.c.",Other_or_Unclassified_Event,26,0,26
+Event,22,Water vehicle incidents,Acute_Contact_Falls_Transport,0,26,26
+Event,23,Rail vehicle incidents,Acute_Contact_Falls_Transport,0,23,23
+Event,56,Exposure to oxygen deficiency,Other_or_Unclassified_Event,0,14,14
+Event,12,Intentional self-harm,Acute_Contact_Falls_Transport,0,7,7
+Nature,12,"Traumatic injuries to muscles, tendons, ligaments, joints, etc.",MSD_Sprain_Strain_Connective,299613,0,299613
+Nature,14,Soft tissue injuries,MSD_Sprain_Strain_Connective,0,298320,298320
+Nature,13,Surface and flesh wounds,Other_or_Unclassified_Nature,0,220568,220568
+Nature,19,Other traumatic injuries and disorders,Other_or_Unclassified_Nature,167493,0,167493
+Nature,13,Open wounds,Acute_High_Energy_Trauma,159709,0,159709
+Nature,14,Surface wounds and bruises,Other_or_Unclassified_Nature,108887,0,108887
+Nature,10,Traumatic injuries or exposures-- nonspecific and unspecified,Other_or_Unclassified_Nature,0,60293,60293
+Nature,32,Viral diseases,Other_or_Unclassified_Nature,42707,13323,56030
+Nature,11,"Traumatic injuries to bones, nerves, spinal cord",Acute_High_Energy_Trauma,36262,0,36262
+Nature,12,"Severe wounds, internal injuries",Acute_High_Energy_Trauma,0,26441,26441
+Nature,18,Multiple traumatic injuries and disorders,Other_or_Unclassified_Nature,15697,9411,25108
+Nature,22,Nervous system and sense organs diseases,Other_or_Unclassified_Nature,9836,4942,14778
+Nature,,,No_OIICS_Pred,8095,6300,14395
+Nature,16,"Effects of poison, toxic, or allergenic exposure",Other_or_Unclassified_Nature,0,12672,12672
+Nature,15,Burns and corrosions,Acute_High_Energy_Trauma,11553,0,11553
+Nature,51,Symptoms,Other_or_Unclassified_Nature,6445,4275,10720
+Nature,16,Intracranial injuries,Acute_High_Energy_Trauma,10105,0,10105
+Nature,15,"Burns, corrosions, electrical injuries",Acute_High_Energy_Trauma,0,9859,9859
+Nature,11,"Injuries to the brain, spinal cord",Acute_High_Energy_Trauma,0,8083,8083
+Nature,27,Musculoskeletal and connective tissue diseases and disorders,MSD_Sprain_Strain_Connective,0,6864,6864
+Nature,27,Musculoskeletal system and connective tissue diseases and disorders,MSD_Sprain_Strain_Connective,6358,0,6358
+Nature,62,Mental disorders and syndromes,Other_or_Unclassified_Nature,2378,2103,4481
+Nature,17,Effects of environmental conditions,Other_or_Unclassified_Nature,2949,0,2949
+Nature,17,Effects of environmental conditions and exposures,Other_or_Unclassified_Nature,0,2587,2587
+Nature,23,Circulatory system diseases,Other_or_Unclassified_Nature,884,705,1589
+Nature,28,Disorders of the skin and subcutaneous tissue,Other_or_Unclassified_Nature,748,575,1323
+Nature,31,Bacterial diseases,Other_or_Unclassified_Nature,377,537,914
+Nature,39,Other infectious and parasitic diseases,Other_or_Unclassified_Nature,345,484,829
+Nature,24,Respiratory system diseases,Other_or_Unclassified_Nature,200,56,256
+Nature,36,Infectious diseases peculiar to the intestines,Other_or_Unclassified_Nature,98,119,217
+Nature,52,Abnormal findings,Other_or_Unclassified_Nature,86,31,117
+Nature,41,"Malignant neoplasms and tumors (cancers, carcinomas, sarcomas)",Other_or_Unclassified_Nature,42,42,84
+Nature,25,Digestive system diseases and disorders,Other_or_Unclassified_Nature,36,2,38
+Nature,19,Traumatic injuries--n.e.c.,Other_or_Unclassified_Nature,0,24,24
+Nature,26,Genitourinary system diseases and disorders,Other_or_Unclassified_Nature,3,12,15
+Nature,34,Mycoses (fungal infections),Other_or_Unclassified_Nature,14,0,14
+Nature,34,"Mycoses, fungal infections",Other_or_Unclassified_Nature,0,14,14
+Nature,29,Other systemic diseases and disorders,Other_or_Unclassified_Nature,7,1,8
+Nature,33,Other arthropod-borne diseases,Other_or_Unclassified_Nature,7,0,7
+Nature,33,Other non-viral arthropod-borne diseases,Other_or_Unclassified_Nature,0,6,6

@@ -1,0 +1,73 @@
+# Co-Scientist Workbench Outbound Steering Brief — Run-01 (OSHA ITA Industrial Injury Severity)
+
+- **Packet ID:** `2026-12-24_steer-osha-ita-run01`
+- **Target Surface:** Google Co-Scientist Workbench (`Hypothesis Generation` / `Data Science Analysis` / `Computational Discovery`)
+- **Data Scope:** Strictly public, zero-authentication U.S. federal datasets (`osha.gov`, `bls.gov`, `enforcedata.dol.gov`) — zero PII, zero confidential or proprietary records.
+
+---
+
+## 1. Calibrated Goal & Steerable Compute Directive
+
+Generate, stress-test, and rank falsifiable, mechanism-driven operational hypotheses—and corresponding reproducible DuckDB/Python econometric specifications—explaining **severe lost-workday injury dynamics** across three U.S. industrial sectors using public **OSHA Injury Tracking Application (ITA)** disclosures:
+
+1. **Manufacturing** (`NAICS 31–33`)
+2. **Warehousing, Storage & High-Velocity Fulfillment** (`NAICS 493`, specifically General Warehousing and Storage `493110`)
+3. **Specialty Trade Contractors / Skilled Trades** (`NAICS 238`)
+
+**Primary Mechanisms Under Investigation:**
+- Nonlinear overtime / annual work-hour intensity (`hours_per_worker = total_hours_worked / annual_average_employees`) and within-shift elapsed-hour fatigue collapse (`time_of_incident − time_started_work`);
+- Establishment headcount scale (`annual_average_employees`) and multi-plant corporate parent governance (`ein` plant network size);
+- Active case-management substitution between **Days Away From Work (`DAFW`)** and **Days of Job Transfer or Restriction (`DJTR`)** across acute trauma vs. musculoskeletal/cumulative-trauma injury classes;
+- Reporting-pyramid truncation (zero minor `total_other_cases` alongside severe `DAFW`) and thermal-overtime seasonality across state heat-standard regimes.
+
+**Compute Directive:** Execute a standard multi-agent hypothesis tournament (`Generation -> Reflection -> Elo Debate -> Evolution`) focused strictly on hypotheses testable deterministically on the verified public ITA + BLS + DOL schemas below. Surface the top 3–5 distinct mechanism classes alongside critical reflection flaws and exact falsification thresholds; treat all literature attributions as provisional pending external primary-source DOI and full-text entailment audit.
+
+---
+
+## 2. Empirical Priors & Verified Schema Anchor
+
+### Verified Public Data Vintage (Late December 2026)
+- **OSHA ITA Hub (`https://www.osha.gov/itadata`):**
+  - **Form 300A Establishment Summaries (32 fields, CY 2016–2025 live):** `> 370,000` private establishments/year (`20–249` peak employees in Appendix A high-hazard industries; `250+` across all Part 1904 industries). Key columns: `ID`, `establishment_ID`, `ein` (`VARCHAR`), `company_name`, `street_address`, `city`, `state`, `zip_code` (`VARCHAR`), `naics_code`, `naics_year`, `establishment_type` (`1` = Private), `size` (`1` `<20`, `2` `20–249` pre-2023, `21` `20–99`, `22` `100–249`, `3` `250+`), `annual_average_employees`, `total_hours_worked`, `no_injuries_illnesses` (`1`=Yes, `2`=No), `total_deaths`, `total_dafw_cases`, `total_djtr_cases`, `total_other_cases`, `total_dafw_days`, `total_djtr_days`, `total_injuries`..`total_other_illnesses`, `year_filing_for`.
+  - **Form 300/301 Case Detail Logs (49 fields, CY 2023–2025 live):** `> 850,000` cases/year from `~90,000` `>= 100`-employee Appendix B establishments (effective Jan 1, 2024 final rule). Key columns: `ID`, `establishment_ID`, `year_of_filing`, `date_of_incident`, `incident_outcome` (`1`=Death, `2`=DAFW, `3`=DJTR, `4`=Other), `dafw_num_away`, `djtr_num_tr` (180-calendar-day per-case statutory cap), `type_of_incident`, `time_started_work`, `time_of_incident`, `time_unknown`, PII-scrubbed narratives (`New_incident_*`, `New_nar_*`), NIOCCS 2018 occupation predictions (`SOC_code`, `SOC_probability`, `Unexpected_NAICS_SOC_Combo`), and BLS automated OIICS predictions (`Nature_code_pred`, `Part_code_pred`, `Event_code_pred`, `Source_code_pred`, `Sec_source_code_pred`).
+- **Companion Zero-Auth Federal Joins:**
+  - **BLS SOII (`download.bls.gov/pub/time.series/is/` & `/cb/`) & QCEW (`data.bls.gov/cew/data/files/{YEAR}/csv/{YEAR}_annual_singlefile.zip`):** Join on 6-digit `naics_code` + `state` / county FIPS for national probability-sampled RSE benchmarks and county employment/wage controls.
+  - **DOL OSHA Inspections (`enforcedata.dol.gov`, `osha_inspection.zip`) & OSHA Severe Injury Reports (`osha.gov/severeinjury`):** Address/ZIP/NAICS deterministic + string-similarity linkage (`SIR` restricted strictly to Federal OSHA states).
+
+### Confirmed Empirical Literature Baselines
+- **Overtime & Fatigue:** Overtime schedules raise injury hazard by `+61%`, `>= 12`-hour shifts by `+24%` to `+37%` (Dembe et al., 2005, `10.1136/oem.2004.016667`; Matre et al., 2021, `10.5271/sjweh.3958`), and manufacturing weeks `> 64` hours sharply raise acute injury odds (Vegso et al., 2007, `10.1002/ajim.20486`). Meta-analyses show a flat plateau across `41–54` hrs/wk before inflecting above `55` hrs/wk, compounded by `< 6` hours daily sleep (`OR = 1.79–2.65`; Lombardi et al., 2010, `10.3109/07420528.2010.489466`).
+- **Warehousing & Restricted-Duty Burden:** Cleaned California `NAICS 493110` ITA filings (`2018–2023`, `n = 3,717` plant-years) peaked at `5.87/100` workers in 2021, while `2023` `DJTR` restricted-duty rates stayed **`74.5%` above 2018** (`3.21` vs. `1.84/100`; Beckman et al., 2025, `10.1002/ajim.23697`).
+- **Enforcement & Recordkeeping Bias:** Randomized Federal OSHA SST inspections cut 5-year serious injuries by `9%` (`2.4` cases; Johnson, Levine, & Toffel, 2023, `10.1257/app.20200659`); a single violation press release matches `210` inspections (Johnson, 2020, `10.1257/aer.20180501`). BLS follow-up audits attribute `35%` of recordkeeping discrepancies to employer misunderstanding of OSHA rules, including misclassifying physician-ordered `DAFW` as `DJTR` light duty (90 FR 28257, July 2025).
+- **CY 2023 National ITA Temporal & Thermal Signals:** Nationwide CY 2023 `100+`-employee ITA cases exhibit a nonlinear injury escalation starting near `85°F` indoors and outdoors (`OR = 1.22` at `>= 110°F` without state heat standards vs. `1.09` with standards; Alahmad et al., 2025, `10.1186/s12940-025-01231-1`), peaking in July–August and at 10:00 AM, with an autumn DST shift spike (Alahmad et al., 2026, `10.1097/JOM.0000000000003648`).
+
+### Verified Local DuckDB Empirical Priors (`CY 2016–2025` Live Ingestion)
+- **Clean Form 300A Universe (`CY 2016–2025`):** `3,206,055` raw filings -> **`2,273,973` clean private-sector plant-years** (`>= 20` employees, `200–4,500` hrs/worker; `2,223,367` in `[500, 4500]` sensitivity) across **`996,050` unique composite facilities (`HNC-03`)**, including `481,098` Manufacturing (`31–33`), `58,862` Warehousing (`493`, `49,320` in `493110`), and `146,356` Specialty Trades (`238`). Exact `2,000.0` hrs/worker defaults represent `23,033` rows (`1.01%`, `HNC-05`) and exhibit artificially depressed `DART` (`0.75` vs. `1.80–2.08` in adjacent manufacturing bands). Federal OSHA private-sector states (`29` states + DC, `HNC-06`) comprise `1,338,971` rows (`58.88%`).
+- **Hours-Weighted Sector Benchmarks (`CY 2023–2025`, `HNC-04`):** `NAICS 493110` (`TRIR = 4.55`, `DART = 3.96`, `DJTR/DART = 65.1%`) sharply exceeds Manufacturing `31–33` (`TRIR = 2.71`, `DART = 1.77`, `DJTR/DART = 53.6%`) and Specialty Trades `238` (`TRIR = 2.38`, `DART = 1.50`, `DJTR/DART = 47.2%`). In `493110`, mega-facilities (`1,000+` emp) under `20+`-plant corporate `ein` networks reach `DART = 5.59` and **`71.5%` `DJTR/DART`** (vs. `40.4%` at single-plant `1,000+` sites), directly diverging from manufacturing scale economies (`DART` falling from `2.54` to `1.17–1.90`). In `NAICS 238`, longitudinal `t -> t+1` composite-key pairs (`2021–2025`, `n = 8,236` truncated vs. `8,349` non-truncated `DAFW >= 1` plants) show zero-Column-J truncated contractors experience **`+33.6%` higher `t+1` `DAFW` days/200k hrs (`52.40` vs. `39.23`)** and **`+54.1%` higher fatality rates (`5.10` vs. `3.31` per 100k FTE)**.
+- **Case Detail & Live Schema Notes (`CY 2023–2025`, `2,363,810` cases):** `HNC-01` `LEFT JOIN` over `305,390` `100+`-employee 300A plant-years preserves **`37,060` zero-injury plants (`12.14%`)** linked to `2,020,681` case rows. `SOC_code = 9999` spans `344,451` rows (`14.57%`; recoded to `NULL`, `HNC-08`); `1,615,694` cases (`68.35%`) pass high-confidence `SOC >= 0.85`; statutory 180-day cap hits total `42,984` `DAFW` and `30,194` `DJTR` cases. Live schema harmonization required: (1) `CY 2023` Case Detail names filing year `year_filing_for`; (2) `CY 2023–2024` (`49` cols, `1,579,583` cases) carry BLS `*_pred` OIICS fields but undergo an **OIICS 2.01 -> 3.03 code shift** (e.g., `Nature 12` changes from MSD muscles/tendons in `2023` to severe wounds/internal injuries in `2024`, while MSD moves to `Nature 14`), requiring year-harmonized `(year, code, title)` mapping; and (3) partial `CY 2025` Case Detail (`through 08-31-2026`, `39` cols, `784,227` cases) carries `Unexpected_NAICS_SOC_Combo`, timestamps, narratives, and durations prior to year-end BLS OIICS prediction append.
+
+---
+
+## 3. Hard Negative Constraints (`DO NOT RE-EXPLORE`)
+
+All candidate hypotheses and analytical pipelines MUST strictly obey `HNC-01` through `HNC-08`:
+
+- **`HNC-01` (No `INNER JOIN` Between 300A and 300/301):** Zero-injury establishments (`no_injuries_illnesses = 2`) have zero rows in Case Detail. ALWAYS anchor on Form 300A via `LEFT JOIN` on `s.establishment_ID = c.establishment_ID AND s.year_filing_for = c.year_of_filing`, coalescing null case counts to `0` for eligible Appendix B filers.
+- **`HNC-02` (No Summing Denominators Across Case Detail Rows):** `total_hours_worked` and `annual_average_employees` repeat establishment totals on every case row; take denominators solely from deduplicated Form 300A rows.
+- **`HNC-03` (No Multi-Year `establishment_ID` Panel Fixed Effects):** Recreated establishment profiles receive fresh `establishment_ID`s; construct longitudinal facility keys from `(ein, normalized_street_address, zip_code, naics4)`.
+- **`HNC-04` (No OLS on `TRIR` or `DART` Against Hours/Worker):** Regressing `Cases / H` on `H / E` introduces mechanical negative Kronmal shared-variable ratio bias plus zero-inflation/small-denominator leverage. Always fit **Negative Binomial (NB2)**, **Quasi-Poisson**, or **Two-Part Hurdle NB2** count GLMs on integer case/day counts with `OFFSET(LN(total_hours_worked))`, restricted cubic splines on `hours_per_worker`, and two-way cluster-robust SEs on `ein` and `state × 4-digit NAICS`.
+- **`HNC-05` (No Unscreened Hours or Unflagged `2,000h` Defaults):** OSHA intake only blocks `hours_per_worker >= 8,760`. Drop `hours_per_worker < 200` (weekly/pay-period typos; sensitivity `< 500`) and `> 4,500` (shift-headcount mismatches); flag and exclude `is_exact_2000h = (total_hours_worked == 2000 * annual_average_employees)` in dose-response sensitivity runs; restrict to statutory scope (`establishment_type = 1`, `annual_average_employees >= 20` for 300A, `>= 100` for 300/301); respect the 180-day statutory cap on `dafw_num_away` / `djtr_num_tr`.
+- **`HNC-06` (No 50-State `SIR` Merges):** OSHA Severe Injury Reports cover the **29 Federal OSHA states ONLY** and exclude all 21 State-Plan states; restrict `SIR` joins strictly to Federal OSHA private-sector establishments.
+- **`HNC-07` (No Withheld Form 301 Covariates):** Worker `age`, `sex`, `date_hired` (tenure), ER visit status, and overnight hospitalization flags are permanently redacted from public ITA releases—never specify models requiring them.
+- **`HNC-08` (No Treating `SOC_code = 9999` as an Occupation):** `9999` marks uncodable titles or unreviewed NIOCCS probability `< 0.85` (`18%` of Case Detail rows). Recode `9999` to `NULL` and gate occupation-specific tests on `SOC_probability >= 0.85` and `Unexpected_NAICS_SOC_Combo = 'N'`.
+
+---
+
+## 4. Frozen Optimization & Falsification Contract
+
+Evaluate, refine, and compete the following 5 seed hypotheses (plus any novel mechanism-class competitors obeying `HNC-01`–`HNC-08`), ranking candidates on causal identifiability, econometric falsifiability on public CY 2016–2025 ITA files, and actionable executive operations impact:
+
+1. **H1 — Multi-Plant Corporate Restricted-Duty Absorption vs. Acute Trauma Invariance:** Multi-plant `ein` network size (`>= 5` sites) selectively elevates `DJTR / (DAFW + DJTR)` and `djtr_num_tr` in musculoskeletal `Nature_code_pred` strata across `NAICS 493110` and `31–33` while leaving acute fracture/amputation `DAFW` unchanged. *Falsified if:* `LN(ein_plant_count)` reduces `DAFW` and `DJTR` equally across both strata or `p >= 0.05` on restricted-duty share.
+2. **H2 — Supra-Linear Annual Overtime Inflection + Shift-Tail Elapsed-Hour Collapse:** Restricted cubic splines on `hours_per_worker` (`knots: 1800, 2000, 2250, 2500`) show positive second derivative above `2,250` hrs/yr coupled with elevated severe `DAFW` (`dafw_num_away >= 14`) at elapsed shift duration `delta_t = (time_of_incident - time_started_work) mod 24 >= 8.5` hours (net of 10:00 AM diurnal baseline). *Falsified if:* spline second derivative `<= 0` above `2,250` hrs/yr or null shift-tail concentration.
+3. **H3 — Mega-Fulfillment Scale Divergence (`493110` vs. `31–33`):** `LN(annual_average_employees)` exhibits positive elasticity on Overexertion/Repetitive Bodily-Reaction `Event_code_pred` rates in `NAICS 493110` (while acute equipment/collision trauma stabilizes/falls), diverging sharply from negative scale economies across both categories in `NAICS 31–33` (controlling for high-confidence `SOC_code` mix and QCEW county wages). *Falsified if:* `beta <= 0` or `p >= 0.05` in `493110`, or no positive divergence vs. `31–33`.
+4. **H4 — Specialty Trades (`NAICS 238`) Safety-Pyramid Truncation Leading Indicator:** Establishments reporting `total_other_cases_t == 0 AND total_dafw_cases_t >= 1` (`Truncated_t`) suffer elevated year-`t+1` `total_dafw_days`, severe `DAFW` (`>= 21` days), fatalities, and unprogrammed OSHA serious citations conditional on lagged `DART_t`. *Falsified if:* `beta <= 0` or `p >= 0.05` on year-`t+1` severe outcomes.
+5. **H5 — Indoor Thermal-Overtime Multiplicative Synergy & State Heat-Rule Attenuation:** Establishment-by-year fixed-effects monthly panels show a positive `July_August × High_Overtime` interaction on afternoon (`13:00–19:00`) and severe `DAFW` (`>= 7` days) incidents in indoor `31–33` and `493110` facilities, attenuated in states with mandatory occupational heat standards. *Falsified if:* interaction `<= 0` or `p >= 0.05` indoors, or zero attenuation under state heat rules.

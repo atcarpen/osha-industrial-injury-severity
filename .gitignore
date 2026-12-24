@@ -1,0 +1,16 @@
+# Raw bulk data & local workspace artifacts
+data/raw/
+local/
+OSHA_ITA_PROJECT_HANDOFF.md
+.venv/
+*.zip
+*.tar.gz
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.tmp
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.secrets*

@@ -1,0 +1,9 @@
+panel_window,pyramid_group_t,n_linked_plant_pairs,total_hours_t1,mean_dart_t,dafw_rate_hw_t1,dafw_days_per_200k_t1,mean_dafw_days_per_case_t1,total_deaths_t1,deaths_per_100k_fte_t1
+Earlier_2016_2020_to_2021,1_Zero_Injury_t,9276,1047700816,0.0,0.532,23.62,44.4,29,5.536
+Earlier_2016_2020_to_2021,2_Truncated_ZeroColJ_DAFW_t,5756,874062207,4.963,1.489,60.28,40.47,26,5.949
+Earlier_2016_2020_to_2021,3_NonTruncated_ColJ_and_DAFW_t,7020,2414714744,4.386,1.176,45.39,38.6,61,5.052
+Earlier_2016_2020_to_2021,4_Other_NonDAFW_Injuries_t,8687,1753050023,1.663,0.56,22.87,40.83,41,4.678
+Recent_2021_2024_to_2025,1_Zero_Injury_t,15105,1808989614,0.0,0.433,20.07,46.41,37,4.091
+Recent_2021_2024_to_2025,2_Truncated_ZeroColJ_DAFW_t,8236,1372519801,4.715,1.279,52.4,40.96,35,5.1
+Recent_2021_2024_to_2025,3_NonTruncated_ColJ_and_DAFW_t,8349,3262595378,4.206,1.005,39.23,39.03,54,3.31
+Recent_2021_2024_to_2025,4_Other_NonDAFW_Injuries_t,11591,2511002516,1.606,0.457,19.63,42.95,41,3.266
