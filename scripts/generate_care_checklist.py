@@ -28,19 +28,25 @@ def load_audit_stats(run_id: str | None) -> dict | None:
     if not audit_path.exists():
         return None
     data = json.loads(audit_path.read_text(encoding="utf-8"))
+    claims = data.get("verdicts") or data.get("claims") or data.get("claim_audits") or []
     if isinstance(data.get("verdict_counts"), dict) and data["verdict_counts"]:
         counts = {str(k).lower(): int(v) for k, v in data["verdict_counts"].items()}
         total = sum(counts.values())
     else:
-        claims = data.get("verdicts") or data.get("claims") or data.get("claim_audits") or []
         c = Counter(str(item.get("verdict") or item.get("status") or "unknown").lower() for item in claims)
         counts = dict(c)
         total = len(claims)
+    settling_count = sum(
+        1
+        for item in claims
+        if str(item.get("settling_passage") or "").strip() and str(item.get("source_locus") or "").strip()
+    )
     return {
         "run_id": run_id,
         "audit_path": audit_path.relative_to(ROOT).as_posix(),
         "total_claims": total,
         "verdict_counts": counts,
+        "settling_passages_verified": settling_count,
     }
 
 
@@ -62,11 +68,17 @@ def render_care_report(
         verified = vc.get("verified", 0)
         total = audit_stats["total_claims"]
         quarantined = total - verified
+        sp_cnt = audit_stats.get("settling_passages_verified", 0)
+        sp_suffix = (
+            f" ({sp_cnt}/{total} verdicts paired with verbatim primary-source `settling_passage` + `source_locus` for zero-trust reproduction)."
+            if sp_cnt
+            else "."
+        )
         qc_line = (
             f"Two-stage independent provenance quarantine audit (`{audit_stats['audit_path']}`): "
             f"**{verified}/{total}** AI-surfaced claims verified against CrossRef, OpenAlex, EuropePMC/PubMed, "
             f"and deterministic local DuckDB datasets; **{quarantined}** unverified, over-extrapolated, or misattributed claims "
-            f"(including `CLM-18` Lee-2019/Vegso-2007 citation misattribution and commercial SEO/law-firm blogs) quarantined and excluded."
+            f"(including `CLM-18` Lee-2019/Vegso-2007 citation misattribution and commercial SEO/law-firm blogs) quarantined and excluded{sp_suffix}"
         )
     else:
         qc_line = "All quantitative outputs independently computed via deterministic local Python/DuckDB scripts; every literature claim audited against primary full-text sources before manuscript inclusion."

@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Co-Scientist Workbench Quarantine Run Bundle Schema",
+  "type": "object",
+  "definitions": {
+    "verdict_tier": {
+      "type": "string",
+      "enum": [
+        "verified",
+        "unverified_identifier",
+        "unsupported_leap",
+        "fabricated_or_refuted"
+      ]
+    },
+    "tournament_hypotheses": {
+      "type": "object",
+      "required": ["run_id", "captured_at_utc", "compute_tier", "hypotheses"],
+      "properties": {
+        "run_id": { "type": "string" },
+        "captured_at_utc": { "type": "string" },
+        "compute_tier": {
+          "type": "string",
+          "enum": ["light-scan", "deep-tournament", "computational-discovery"]
+        },
+        "hypotheses": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["hypothesis_id", "title", "mechanism_class", "rank"],
+            "properties": {
+              "hypothesis_id": { "type": "string" },
+              "title": { "type": "string" },
+              "mechanism_class": { "type": "string" },
+              "rank": { "type": "integer", "minimum": 1 },
+              "elo_score": { "type": "number" },
+              "proximity_cluster": { "type": "string" },
+              "reflection_critique": { "type": "string" },
+              "proposed_test": { "type": "string" },
+              "target_dsm5_cluster": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "provenance_ledger": {
+      "type": "object",
+      "required": ["run_id", "captured_at_utc", "claims"],
+      "properties": {
+        "run_id": { "type": "string" },
+        "captured_at_utc": { "type": "string" },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["claim_id", "hypothesis_id", "claim_text", "source_citation"],
+            "properties": {
+              "claim_id": { "type": "string" },
+              "hypothesis_id": { "type": "string" },
+              "claim_text": { "type": "string" },
+              "source_citation": { "type": "string" },
+              "doi_or_pmid": { "type": "string" },
+              "highlighted_span": { "type": "string" },
+              "quantitative_value": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "absence_search_proof": {
+      "type": ["object", "null"],
+      "description": "Deterministic zero-hit or term-frequency proof computed over retrieved primary full text or abstract when a claim fails by omission or scope leap.",
+      "properties": {
+        "source_id": { "type": "string" },
+        "corpus_scope": {
+          "type": "string",
+          "enum": [
+            "pmc_oa_fulltext",
+            "pubmed_abstract",
+            "crossref_openalex_abstract",
+            "local_artifact"
+          ]
+        },
+        "text_char_length": { "type": "integer", "minimum": 0 },
+        "term_hit_counts": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        }
+      },
+      "required": ["source_id", "corpus_scope", "text_char_length", "term_hit_counts"]
+    },
+    "audit_report": {
+      "type": "object",
+      "required": ["run_id", "audited_at_utc", "verdict_counts", "verdicts"],
+      "properties": {
+        "run_id": { "type": "string" },
+        "audited_at_utc": { "type": "string" },
+        "hypotheses_audited": { "type": "integer", "minimum": 0 },
+        "verdict_counts": { "type": "object" },
+        "verdicts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "claim_id",
+              "hypothesis_id",
+              "verdict",
+              "rationale",
+              "settling_passage",
+              "source_locus"
+            ],
+            "properties": {
+              "claim_id": { "type": "string" },
+              "hypothesis_id": { "type": "string" },
+              "verdict": { "$ref": "#/definitions/verdict_tier" },
+              "rationale": { "type": "string" },
+              "settling_passage": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Exact verbatim primary-source excerpt (never an auditor paraphrase) that settled the verdict."
+              },
+              "source_locus": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Persistent source identifier plus exact section, table, or local JSON/file key locus where settling_passage appears."
+              },
+              "absence_search_proof": { "$ref": "#/definitions/absence_search_proof" },
+              "independent_primary_sources": { "type": "integer", "minimum": 0 }
+            }
+          }
+        }
+      }
+    }
+  }
+}
