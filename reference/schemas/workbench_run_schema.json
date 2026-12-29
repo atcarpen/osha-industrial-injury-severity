@@ -1,15 +1,17 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Co-Scientist Workbench Quarantine Run Bundle Schema",
+  "title": "Co-Scientist Workbench Quarantine Run Bundle Schema (v2 Zero-Trust Provenance)",
   "type": "object",
   "definitions": {
     "verdict_tier": {
       "type": "string",
       "enum": [
         "verified",
-        "unverified_identifier",
+        "contradicted",
+        "not_found",
         "unsupported_leap",
-        "fabricated_or_refuted"
+        "unverified_identifier",
+        "fabricated_citation"
       ]
     },
     "tournament_hypotheses": {
@@ -67,27 +69,43 @@
         }
       }
     },
-    "absence_search_proof": {
+    "search_record": {
       "type": ["object", "null"],
-      "description": "Deterministic zero-hit or term-frequency proof computed over retrieved primary full text or abstract when a claim fails by omission or scope leap.",
+      "description": "Reproducible negative/scope search record required whenever a claim is graded not_found, unverified_identifier, or fabricated_citation (and optional on contradicted / unsupported_leap verdicts).",
       "properties": {
-        "source_id": { "type": "string" },
-        "corpus_scope": {
+        "source_id": { "type": "string", "minLength": 1 },
+        "fulltext_version": {
           "type": "string",
-          "enum": [
-            "pmc_oa_fulltext",
-            "pubmed_abstract",
-            "crossref_openalex_abstract",
-            "local_artifact"
-          ]
+          "minLength": 1,
+          "description": "Exact text version inspected (e.g., PMC Open Access BioC JSON VoR + retrieval date/char count, preprint version, or PubMed official abstract when publisher PDF is paywalled)."
         },
-        "text_char_length": { "type": "integer", "minimum": 0 },
-        "term_hit_counts": {
+        "sections_checked": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "terms_checked": {
           "type": "object",
           "additionalProperties": { "type": "integer", "minimum": 0 }
+        },
+        "closest_passage": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Exact verbatim substring from the cited source showing the closest topic/result actually present."
+        },
+        "closest_passage_locus": {
+          "type": "string",
+          "minLength": 1
         }
       },
-      "required": ["source_id", "corpus_scope", "text_char_length", "term_hit_counts"]
+      "required": [
+        "source_id",
+        "fulltext_version",
+        "sections_checked",
+        "terms_checked",
+        "closest_passage",
+        "closest_passage_locus"
+      ]
     },
     "audit_report": {
       "type": "object",
@@ -107,7 +125,8 @@
               "verdict",
               "rationale",
               "settling_passage",
-              "source_locus"
+              "source_locus",
+              "search_record"
             ],
             "properties": {
               "claim_id": { "type": "string" },
@@ -115,16 +134,15 @@
               "verdict": { "$ref": "#/definitions/verdict_tier" },
               "rationale": { "type": "string" },
               "settling_passage": {
-                "type": "string",
-                "minLength": 1,
-                "description": "Exact verbatim primary-source excerpt (never an auditor paraphrase) that settled the verdict."
+                "type": ["string", "null"],
+                "description": "Exact verbatim primary-source excerpt (never paraphrased) required for verified, contradicted, and unsupported_leap verdicts; MUST be null for not_found, unverified_identifier, and fabricated_citation."
               },
               "source_locus": {
                 "type": "string",
                 "minLength": 1,
-                "description": "Persistent source identifier plus exact section, table, or local JSON/file key locus where settling_passage appears."
+                "description": "Persistent source identifier plus exact structural section, table, or local JSON/file key locus."
               },
-              "absence_search_proof": { "$ref": "#/definitions/absence_search_proof" },
+              "search_record": { "$ref": "#/definitions/search_record" },
               "independent_primary_sources": { "type": "integer", "minimum": 0 }
             }
           }

@@ -39,7 +39,12 @@ def load_audit_stats(run_id: str | None) -> dict | None:
     settling_count = sum(
         1
         for item in claims
-        if str(item.get("settling_passage") or "").strip() and str(item.get("source_locus") or "").strip()
+        if isinstance(item.get("settling_passage"), str) and item["settling_passage"].strip() and str(item.get("source_locus") or "").strip()
+    )
+    search_rec_count = sum(
+        1
+        for item in claims
+        if isinstance(item.get("search_record"), dict) and item["search_record"].get("fulltext_version")
     )
     return {
         "run_id": run_id,
@@ -47,6 +52,7 @@ def load_audit_stats(run_id: str | None) -> dict | None:
         "total_claims": total,
         "verdict_counts": counts,
         "settling_passages_verified": settling_count,
+        "search_records_verified": search_rec_count,
     }
 
 
@@ -69,11 +75,13 @@ def render_care_report(
         total = audit_stats["total_claims"]
         quarantined = total - verified
         sp_cnt = audit_stats.get("settling_passages_verified", 0)
-        sp_suffix = (
-            f" ({sp_cnt}/{total} verdicts paired with verbatim primary-source `settling_passage` + `source_locus` for zero-trust reproduction)."
-            if sp_cnt
-            else "."
-        )
+        sr_cnt = audit_stats.get("search_records_verified", 0)
+        if sp_cnt or sr_cnt:
+            sp_suffix = (
+                f" ({sp_cnt} passage-backed verbatim `settling_passage` records + {sr_cnt} versioned `search_record` logs archived for zero-trust reproduction)."
+            )
+        else:
+            sp_suffix = "."
         qc_line = (
             f"Two-stage independent provenance quarantine audit (`{audit_stats['audit_path']}`): "
             f"**{verified}/{total}** AI-surfaced claims verified against CrossRef, OpenAlex, EuropePMC/PubMed, "
